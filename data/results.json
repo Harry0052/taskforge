@@ -1,0 +1,2194 @@
+{
+ "generatedBy": "scripts/build_demo_data.py (taskforge.analyze on the committed banking files)",
+ "items": [
+  {
+   "confidence": 0.392446,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00562",
+   "specialist": "pending_top_up",
+   "text": "what is required documents for new card process ?"
+  },
+  {
+   "confidence": 0.305722,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00563",
+   "specialist": "contactless_not_working",
+   "text": "I don't know what's wrong, my contactless stopped working. Tried it in a few different places today and it didn't work in any of them."
+  },
+  {
+   "confidence": 0.404001,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00564",
+   "specialist": "contactless_not_working",
+   "text": "How do I get the contactless feature to work for my card?"
+  },
+  {
+   "confidence": 0.447673,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00565",
+   "specialist": "contactless_not_working",
+   "text": "I tried to pay contactless at the bus today and it didn't work. Any ideas why?"
+  },
+  {
+   "confidence": 0.358421,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00566",
+   "specialist": "cancel_transfer",
+   "text": "I've been unable to pay contactless with my card for over a week now. Is there a way to fix this issue?"
+  },
+  {
+   "confidence": 0.391408,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00567",
+   "specialist": "contactless_not_working",
+   "text": "Do you know why my contactless won't work?"
+  },
+  {
+   "confidence": 0.442006,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00569",
+   "specialist": "contactless_not_working",
+   "text": "Do I need to replace my card if it didn't work when I tried to pay contactless at the shop today?"
+  },
+  {
+   "confidence": 0.323163,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00570",
+   "specialist": "get_physical_card",
+   "text": "For some reason my contactless has stopped working. I don't know what the problem is. What can I do?"
+  },
+  {
+   "confidence": 0.333127,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00572",
+   "specialist": "pending_top_up",
+   "text": "Contactless isn't working for me"
+  },
+  {
+   "confidence": 0.334667,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00575",
+   "specialist": "contactless_not_working",
+   "text": "What can I do if contactless doesn't work?"
+  },
+  {
+   "confidence": 0.515938,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00578",
+   "specialist": "contactless_not_working",
+   "text": "My contactless is not working"
+  },
+  {
+   "confidence": 0.42386,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00581",
+   "specialist": "contactless_not_working",
+   "text": "I'm unable to use contactless payments for purchases."
+  },
+  {
+   "confidence": 0.403805,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00582",
+   "specialist": "contactless_not_working",
+   "text": "When I tried to pay for my bus ride, the contactless payment wouldn't work. How can I prevent this in the future?"
+  },
+  {
+   "confidence": 0.413287,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00587",
+   "specialist": "contactless_not_working",
+   "text": "The contactless I have won't work."
+  },
+  {
+   "confidence": 0.344387,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00596",
+   "specialist": "contactless_not_working",
+   "text": "How do I enable contactless pay?"
+  },
+  {
+   "confidence": 0.597443,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00597",
+   "specialist": "cancel_transfer",
+   "text": "Do I need to make a regular payment before a contactless one?"
+  },
+  {
+   "confidence": 0.409294,
+   "gold": "contactless_not_working",
+   "id": "b77-test-00599",
+   "specialist": "cancel_transfer",
+   "text": "Should i reinstall the payment app?"
+  },
+  {
+   "confidence": 0.414915,
+   "gold": "pending_top_up",
+   "id": "b77-test-00641",
+   "specialist": "pending_top_up",
+   "text": "My card was topped this morning but I can't see the funds. Why didn't it complete?"
+  },
+  {
+   "confidence": 0.78649,
+   "gold": "pending_top_up",
+   "id": "b77-test-00643",
+   "specialist": "pending_top_up",
+   "text": "there's a delay in my top-up"
+  },
+  {
+   "confidence": 0.831214,
+   "gold": "pending_top_up",
+   "id": "b77-test-00648",
+   "specialist": "pending_top_up",
+   "text": "What is going on? My top-up is still pending. I use your system all the time but now it is just showing as pending."
+  },
+  {
+   "confidence": 0.955139,
+   "gold": "pending_top_up",
+   "id": "b77-test-00652",
+   "specialist": "pending_top_up",
+   "text": "My top up is pending."
+  },
+  {
+   "confidence": 0.729166,
+   "gold": "pending_top_up",
+   "id": "b77-test-00653",
+   "specialist": "pending_top_up",
+   "text": "Can you look into my top up please.  I made it over three hours ago and yet it's still pending."
+  },
+  {
+   "confidence": 0.767221,
+   "gold": "pending_top_up",
+   "id": "b77-test-00654",
+   "specialist": "pending_top_up",
+   "text": "Can you please make my top up go through as soon as possible. I really need the money and it has been pending for an hour already."
+  },
+  {
+   "confidence": 0.636168,
+   "gold": "pending_top_up",
+   "id": "b77-test-00655",
+   "specialist": "pending_top_up",
+   "text": "What's going on with the top-up? All it says is pending, pending, pending! I use your service several times a week and have never had a problem before! What's going on here?"
+  },
+  {
+   "confidence": 0.762422,
+   "gold": "pending_top_up",
+   "id": "b77-test-00661",
+   "specialist": "pending_top_up",
+   "text": "top up did not complete"
+  },
+  {
+   "confidence": 0.954457,
+   "gold": "pending_top_up",
+   "id": "b77-test-00663",
+   "specialist": "pending_top_up",
+   "text": "Why is my top up still pending?"
+  },
+  {
+   "confidence": 0.481353,
+   "gold": "pending_top_up",
+   "id": "b77-test-00666",
+   "specialist": "pending_top_up",
+   "text": "OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?"
+  },
+  {
+   "confidence": 0.814348,
+   "gold": "pending_top_up",
+   "id": "b77-test-00667",
+   "specialist": "pending_top_up",
+   "text": "I'm attempting to top-up my account but it has been pending for an hour."
+  },
+  {
+   "confidence": 0.930821,
+   "gold": "pending_top_up",
+   "id": "b77-test-00668",
+   "specialist": "pending_top_up",
+   "text": "Why is my top-up still outstanding?"
+  },
+  {
+   "confidence": 0.873894,
+   "gold": "pending_top_up",
+   "id": "b77-test-00670",
+   "specialist": "pending_top_up",
+   "text": "My top up hasn't worked, it's been stuck in pending for the last couple hours"
+  },
+  {
+   "confidence": 0.744848,
+   "gold": "pending_top_up",
+   "id": "b77-test-00672",
+   "specialist": "pending_top_up",
+   "text": "Why does my top up say still pending when I used my card to do it."
+  },
+  {
+   "confidence": 0.66991,
+   "gold": "pending_top_up",
+   "id": "b77-test-00674",
+   "specialist": "pending_top_up",
+   "text": "Hi. I'm a new customer to your system and I think something isn't working right - or maybe it is. Maybe you can confirm. I tried to top up today (my first time ever) and it's been stuck at \"pending\" for over an hour now. Is it supposed to do this or is there something wrong in the system?"
+  },
+  {
+   "confidence": 0.954457,
+   "gold": "pending_top_up",
+   "id": "b77-test-00675",
+   "specialist": "pending_top_up",
+   "text": "Why is my top-up still pending?"
+  },
+  {
+   "confidence": 0.704455,
+   "gold": "pending_top_up",
+   "id": "b77-test-00676",
+   "specialist": "pending_top_up",
+   "text": "Topping up my card is not working because I believe the top up is pending"
+  },
+  {
+   "confidence": 0.754642,
+   "gold": "pending_top_up",
+   "id": "b77-test-00678",
+   "specialist": "pending_top_up",
+   "text": "The top-up has a definite problem! I regularly use your service and haven't had a problem before, but now the top-up just shows pending. Please tell my why it continues to show pending."
+  },
+  {
+   "confidence": 0.713274,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00682",
+   "specialist": "cancel_transfer",
+   "text": "Can I cancel my transaction?"
+  },
+  {
+   "confidence": 0.920034,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00683",
+   "specialist": "cancel_transfer",
+   "text": "I made a transaction but did it to the wrong account."
+  },
+  {
+   "confidence": 0.892823,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00685",
+   "specialist": "cancel_transfer",
+   "text": "I need you to cancel a transfer that I made.  It is the wrong account number and the app won't let me stop the transaction.  Please stop it!"
+  },
+  {
+   "confidence": 0.865915,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00686",
+   "specialist": "cancel_transfer",
+   "text": "I need to cancel my recent transfer immediately, I made a mistake there, please help quickly before it goes through"
+  },
+  {
+   "confidence": 0.862553,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00687",
+   "specialist": "cancel_transfer",
+   "text": "I would like to revert a transaction I did this morning"
+  },
+  {
+   "confidence": 0.760947,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00688",
+   "specialist": "cancel_transfer",
+   "text": "If I make a transaction can I cancel it?"
+  },
+  {
+   "confidence": 0.846723,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00692",
+   "specialist": "cancel_transfer",
+   "text": "I want to cancel a transfer right away! Can you help?"
+  },
+  {
+   "confidence": 0.842832,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00700",
+   "specialist": "cancel_transfer",
+   "text": "I transferred the wrong amount and would like to cancel the transaction."
+  },
+  {
+   "confidence": 0.766453,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00701",
+   "specialist": "cancel_transfer",
+   "text": "I made a mistake when I did a transfer so now what can I do to fix that?"
+  },
+  {
+   "confidence": 0.862044,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00702",
+   "specialist": "cancel_transfer",
+   "text": "I need to cancel an incorrect transaction."
+  },
+  {
+   "confidence": 0.876105,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00704",
+   "specialist": "cancel_transfer",
+   "text": "I made a mistake with a transaction!"
+  },
+  {
+   "confidence": 0.644875,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00710",
+   "specialist": "cancel_transfer",
+   "text": "My transaction needs to be canceled."
+  },
+  {
+   "confidence": 0.711442,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00711",
+   "specialist": "cancel_transfer",
+   "text": "I need to make an immediate cancellation related to a transfer. This was a mistake. Please assist quickly so this does not actually go through."
+  },
+  {
+   "confidence": 0.954873,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00712",
+   "specialist": "cancel_transfer",
+   "text": "I made a mistake and need to cancel a transaction"
+  },
+  {
+   "confidence": 0.552654,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00713",
+   "specialist": "cancel_transfer",
+   "text": "I made an error in payment yesterday and I need it fixed asap because it's for my rent tomorrow."
+  },
+  {
+   "confidence": 0.788331,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00716",
+   "specialist": "cancel_transfer",
+   "text": "I need help cancelling a transaction."
+  },
+  {
+   "confidence": 0.954623,
+   "gold": "cancel_transfer",
+   "id": "b77-test-00719",
+   "specialist": "cancel_transfer",
+   "text": "Please help me!  I need to cancel a transaction."
+  },
+  {
+   "confidence": 0.733391,
+   "gold": "get_physical_card",
+   "id": "b77-test-01240",
+   "specialist": "get_physical_card",
+   "text": "What do I do with my card PIN?"
+  },
+  {
+   "confidence": 0.732704,
+   "gold": "get_physical_card",
+   "id": "b77-test-01242",
+   "specialist": "get_physical_card",
+   "text": "I do not have my pin"
+  },
+  {
+   "confidence": 0.725888,
+   "gold": "get_physical_card",
+   "id": "b77-test-01244",
+   "specialist": "get_physical_card",
+   "text": "I cannot seem to find my PIN. Where is it?"
+  },
+  {
+   "confidence": 0.683712,
+   "gold": "get_physical_card",
+   "id": "b77-test-01245",
+   "specialist": "get_physical_card",
+   "text": "How do I set-up my PIN for the new card?"
+  },
+  {
+   "confidence": 0.912889,
+   "gold": "get_physical_card",
+   "id": "b77-test-01246",
+   "specialist": "get_physical_card",
+   "text": "How do I find my card PIN?"
+  },
+  {
+   "confidence": 0.823865,
+   "gold": "get_physical_card",
+   "id": "b77-test-01254",
+   "specialist": "get_physical_card",
+   "text": "what is my card PIN"
+  },
+  {
+   "confidence": 0.631029,
+   "gold": "get_physical_card",
+   "id": "b77-test-01255",
+   "specialist": "get_physical_card",
+   "text": "And what about the Card's PIN?"
+  },
+  {
+   "confidence": 0.799425,
+   "gold": "get_physical_card",
+   "id": "b77-test-01256",
+   "specialist": "get_physical_card",
+   "text": "About this card PIN?"
+  },
+  {
+   "confidence": 0.792785,
+   "gold": "get_physical_card",
+   "id": "b77-test-01257",
+   "specialist": "get_physical_card",
+   "text": "I received my card but not my PIN."
+  },
+  {
+   "confidence": 0.720249,
+   "gold": "get_physical_card",
+   "id": "b77-test-01260",
+   "specialist": "get_physical_card",
+   "text": "Does my PIN come with my card?"
+  },
+  {
+   "confidence": 0.715705,
+   "gold": "get_physical_card",
+   "id": "b77-test-01264",
+   "specialist": "get_physical_card",
+   "text": "Please help in finding my card PIN, thank you!"
+  },
+  {
+   "confidence": 0.80374,
+   "gold": "get_physical_card",
+   "id": "b77-test-01266",
+   "specialist": "get_physical_card",
+   "text": "I still don't have my pin."
+  },
+  {
+   "confidence": 0.757342,
+   "gold": "get_physical_card",
+   "id": "b77-test-01267",
+   "specialist": "get_physical_card",
+   "text": "So what about the card PIN?"
+  },
+  {
+   "confidence": 0.772212,
+   "gold": "get_physical_card",
+   "id": "b77-test-01269",
+   "specialist": "get_physical_card",
+   "text": "I need my PIN"
+  },
+  {
+   "confidence": 0.898985,
+   "gold": "get_physical_card",
+   "id": "b77-test-01270",
+   "specialist": "get_physical_card",
+   "text": "Where can I find my PIN?"
+  },
+  {
+   "confidence": 0.74552,
+   "gold": "get_physical_card",
+   "id": "b77-test-01271",
+   "specialist": "get_physical_card",
+   "text": "When do I receive my PIN"
+  },
+  {
+   "confidence": 0.623133,
+   "gold": "get_physical_card",
+   "id": "b77-test-01273",
+   "specialist": "get_physical_card",
+   "text": "Is PIN delivered separately?"
+  },
+  {
+   "confidence": 0.430454,
+   "gold": "get_physical_card",
+   "id": "b77-test-01275",
+   "specialist": "get_physical_card",
+   "text": "What do I need to do for a PIN?"
+  },
+  {
+   "confidence": 0.770636,
+   "gold": "get_physical_card",
+   "id": "b77-test-01276",
+   "specialist": "get_physical_card",
+   "text": "Why can't I find my PIN?"
+  }
+ ],
+ "labels": [
+  "cancel_transfer",
+  "contactless_not_working",
+  "get_physical_card",
+  "pending_top_up"
+ ],
+ "models": [
+  {
+   "cost": {
+    "baselineFixed": "0.00000000",
+    "baselineInference": "0.00010695",
+    "baselineMissed": 24,
+    "defaultReview": "0.50000000",
+    "evaluatedItems": 71,
+    "forecastVolume": 100000,
+    "horizon": "12 months",
+    "pythonCrossovers": [
+     {
+      "equality": null,
+      "firstStrictSaving": 7092,
+      "outcome": "finite_crossover",
+      "review": "0.25000000"
+     },
+     {
+      "equality": null,
+      "firstStrictSaving": 3548,
+      "outcome": "finite_crossover",
+      "review": "0.50000000"
+     },
+     {
+      "equality": null,
+      "firstStrictSaving": 1775,
+      "outcome": "finite_crossover",
+      "review": "1.00000000"
+     },
+     {
+      "equality": null,
+      "firstStrictSaving": 888,
+      "outcome": "finite_crossover",
+      "review": "2.00000000"
+     }
+    ],
+    "specialistComponents": {
+     "integration": "500.00000000",
+     "labeling": "0.00000000",
+     "training": "100.00000000"
+    },
+    "specialistFixed": "600.00000000",
+    "specialistInference": "0.00000050",
+    "specialistMissed": 0
+   },
+   "evidence": {
+    "calibration": {
+     "bins": [
+      {
+       "accuracy": 0.5,
+       "count": 8,
+       "mean_confidence": 0.3479,
+       "range": [
+        0.2,
+        0.4
+       ]
+      },
+      {
+       "accuracy": 0.8462,
+       "count": 13,
+       "mean_confidence": 0.4567,
+       "range": [
+        0.4,
+        0.6
+       ]
+      },
+      {
+       "accuracy": 1.0,
+       "count": 29,
+       "mean_confidence": 0.7291,
+       "range": [
+        0.6,
+        0.8
+       ]
+      },
+      {
+       "accuracy": 1.0,
+       "count": 21,
+       "mean_confidence": 0.8873,
+       "range": [
+        0.8,
+        1.0
+       ]
+      }
+     ],
+     "brier_score": 0.1216,
+     "correctness_average_precision": 0.9927,
+     "correctness_roc_auc": 0.9231,
+     "expected_calibration_error": 0.2324,
+     "note": "Top-class probability of the TF-IDF logistic regression versus whether that prediction was right. Small bins are noisy at this sample size.",
+     "scored_items": 71
+    },
+    "comparison": {
+     "assumptions": [
+      "Evaluation items are treated as independent draws from one population.",
+      "The general model was run once (temperature 0), so run-to-run variance is not measured.",
+      "Intervals describe sampling error on this evaluation set only; they say nothing about label noise or a shifted request mix."
+     ],
+     "general_macro_f1": {
+      "ci95": [
+       0.6604,
+       0.736
+      ],
+      "point": 0.7041
+     },
+     "items": 71,
+     "macro_f1_difference": {
+      "ci95": [
+       0.1258,
+       0.2697
+      ],
+      "effect_size": "specialist minus general, in macro-F1 points (0 to 1 scale)",
+      "point": 0.2025
+     },
+     "mcnemar_exact": {
+      "only_general_correct": 4,
+      "only_specialist_correct": 23,
+      "p_value_two_sided": 0.000311
+     },
+     "method": "percentile bootstrap over evaluation items, paired resampling",
+     "resamples": 10000,
+     "seed": 20261203,
+     "specialist_macro_f1": {
+      "ci95": [
+       0.8278,
+       0.9696
+      ],
+      "point": 0.9066
+     }
+    },
+    "drift": {
+     "metric": "PSI of label shares: validation gold labels versus evaluation predictions",
+     "psi": 0.1368,
+     "reading": "rule of thumb, not a test: below 0.10 stable, 0.10 to 0.25 watch, above 0.25 investigate"
+    },
+    "replay": {
+     "fixed_cost_gap": 600.0,
+     "max_drawdown_p95": 0.0,
+     "mean_saving_per_request": 0.16912053,
+     "method": "seeded bootstrap replay of recorded per-item outcomes (not a time series)",
+     "net_position_median": 16314.895,
+     "net_position_p05": 16186.12,
+     "paths": 500,
+     "probability_net_positive_at_end": 1.0,
+     "requests_per_path": 100000,
+     "seed": 20261204,
+     "var_style_note": "net_position_p05 is the 5th percentile of the net position after the stated number of requests, a one-sided 95 percent shortfall level."
+    }
+   },
+   "general": [
+    {
+     "label": "get_physical_card",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    }
+   ],
+   "id": "gpt-4o-mini",
+   "measured": {
+    "generalMeanMs": 496.6,
+    "generalMedianMs": 388.2,
+    "generalTotalMs": 35257.325,
+    "note": "HELM inference_runtime of the hosted API call: network and queueing included, hardware unknown."
+   },
+   "name": "gpt-4o-mini",
+   "provider": "openai (recorded by Stanford CRFM HELM finance v1.0.0)",
+   "quality": {
+    "gate": {
+     "min_macro_f1": "0.75000000",
+     "min_per_class_recall": "0.50000000",
+     "passed": true,
+     "specialist_macro_f1": "0.906590",
+     "specialist_min_recall": "0.647059"
+    },
+    "general": {
+     "macroF1": "0.704072",
+     "perLabel": [
+      {
+       "f1": "0.969697",
+       "label": "cancel_transfer",
+       "precision": "1.000000",
+       "recall": "0.941176",
+       "support": 17
+      },
+      {
+       "f1": "0.937500",
+       "label": "contactless_not_working",
+       "precision": "1.000000",
+       "recall": "0.882353",
+       "support": 17
+      },
+      {
+       "f1": "0.000000",
+       "label": "get_physical_card",
+       "precision": "0.000000",
+       "recall": "0.000000",
+       "support": 19
+      },
+      {
+       "f1": "0.909091",
+       "label": "pending_top_up",
+       "precision": "1.000000",
+       "recall": "0.833333",
+       "support": 18
+      }
+     ],
+     "statusCounts": {
+      "abstain": 24,
+      "no_result": 0,
+      "scored": 47,
+      "timeout": 0
+     }
+    },
+    "specialist": {
+     "macroF1": "0.906590",
+     "perLabel": [
+      {
+       "f1": "0.918919",
+       "label": "cancel_transfer",
+       "precision": "0.850000",
+       "recall": "1.000000",
+       "support": 17
+      },
+      {
+       "f1": "0.785714",
+       "label": "contactless_not_working",
+       "precision": "1.000000",
+       "recall": "0.647059",
+       "support": 17
+      },
+      {
+       "f1": "0.974359",
+       "label": "get_physical_card",
+       "precision": "0.950000",
+       "recall": "1.000000",
+       "support": 19
+      },
+      {
+       "f1": "0.947368",
+       "label": "pending_top_up",
+       "precision": "0.900000",
+       "recall": "1.000000",
+       "support": 18
+      }
+     ],
+     "statusCounts": {
+      "abstain": 0,
+      "no_result": 0,
+      "scored": 71,
+      "timeout": 0
+     }
+    }
+   },
+   "revision": "2024-07-18",
+   "run": "temperature 0.0, max_tokens 30, 5 in-context examples; 77-way prompt",
+   "timings": {
+    "analysis_host": "Linux x86_64 3.12.16",
+    "general_trace_host": "Stanford CRFM HELM run banking77 v1.0.0",
+    "general_trace_wall_time_ms_total": 35257.325,
+    "provenance": "recorded",
+    "specialist_evaluation_wall_time_ms": 1.777,
+    "specialist_train_wall_time_ms": 22.97
+   }
+  },
+  {
+   "cost": {
+    "baselineFixed": "0.00000000",
+    "baselineInference": "0.00034727",
+    "baselineMissed": 28,
+    "defaultReview": "0.50000000",
+    "evaluatedItems": 71,
+    "forecastVolume": 100000,
+    "horizon": "12 months",
+    "pythonCrossovers": [
+     {
+      "equality": null,
+      "firstStrictSaving": 6065,
+      "outcome": "finite_crossover",
+      "review": "0.25000000"
+     },
+     {
+      "equality": null,
+      "firstStrictSaving": 3038,
+      "outcome": "finite_crossover",
+      "review": "0.50000000"
+     },
+     {
+      "equality": null,
+      "firstStrictSaving": 1521,
+      "outcome": "finite_crossover",
+      "review": "1.00000000"
+     },
+     {
+      "equality": null,
+      "firstStrictSaving": 761,
+      "outcome": "finite_crossover",
+      "review": "2.00000000"
+     }
+    ],
+    "specialistComponents": {
+     "integration": "500.00000000",
+     "labeling": "0.00000000",
+     "training": "100.00000000"
+    },
+    "specialistFixed": "600.00000000",
+    "specialistInference": "0.00000050",
+    "specialistMissed": 0
+   },
+   "evidence": {
+    "calibration": {
+     "bins": [
+      {
+       "accuracy": 0.5,
+       "count": 8,
+       "mean_confidence": 0.3479,
+       "range": [
+        0.2,
+        0.4
+       ]
+      },
+      {
+       "accuracy": 0.8462,
+       "count": 13,
+       "mean_confidence": 0.4567,
+       "range": [
+        0.4,
+        0.6
+       ]
+      },
+      {
+       "accuracy": 1.0,
+       "count": 29,
+       "mean_confidence": 0.7291,
+       "range": [
+        0.6,
+        0.8
+       ]
+      },
+      {
+       "accuracy": 1.0,
+       "count": 21,
+       "mean_confidence": 0.8873,
+       "range": [
+        0.8,
+        1.0
+       ]
+      }
+     ],
+     "brier_score": 0.1216,
+     "correctness_average_precision": 0.9927,
+     "correctness_roc_auc": 0.9231,
+     "expected_calibration_error": 0.2324,
+     "note": "Top-class probability of the TF-IDF logistic regression versus whether that prediction was right. Small bins are noisy at this sample size.",
+     "scored_items": 71
+    },
+    "comparison": {
+     "assumptions": [
+      "Evaluation items are treated as independent draws from one population.",
+      "The general model was run once (temperature 0), so run-to-run variance is not measured.",
+      "Intervals describe sampling error on this evaluation set only; they say nothing about label noise or a shifted request mix."
+     ],
+     "general_macro_f1": {
+      "ci95": [
+       0.6091,
+       0.7135
+      ],
+      "point": 0.6697
+     },
+     "items": 71,
+     "macro_f1_difference": {
+      "ci95": [
+       0.1526,
+       0.3164
+      ],
+      "effect_size": "specialist minus general, in macro-F1 points (0 to 1 scale)",
+      "point": 0.2368
+     },
+     "mcnemar_exact": {
+      "only_general_correct": 4,
+      "only_specialist_correct": 27,
+      "p_value_two_sided": 3.4e-05
+     },
+     "method": "percentile bootstrap over evaluation items, paired resampling",
+     "resamples": 10000,
+     "seed": 20261203,
+     "specialist_macro_f1": {
+      "ci95": [
+       0.8278,
+       0.9696
+      ],
+      "point": 0.9066
+     }
+    },
+    "drift": {
+     "metric": "PSI of label shares: validation gold labels versus evaluation predictions",
+     "psi": 0.1368,
+     "reading": "rule of thumb, not a test: below 0.10 stable, 0.10 to 0.25 watch, above 0.25 investigate"
+    },
+    "replay": {
+     "fixed_cost_gap": 600.0,
+     "max_drawdown_p95": 0.0,
+     "mean_saving_per_request": 0.19752987,
+     "method": "seeded bootstrap replay of recorded per-item outcomes (not a time series)",
+     "net_position_median": 19156.677,
+     "net_position_p05": 19029.627,
+     "paths": 500,
+     "probability_net_positive_at_end": 1.0,
+     "requests_per_path": 100000,
+     "seed": 20261204,
+     "var_style_note": "net_position_p05 is the 5th percentile of the net position after the stated number of requests, a one-sided 95 percent shortfall level."
+    }
+   },
+   "general": [
+    {
+     "label": "get_physical_card",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    }
+   ],
+   "id": "gpt-3.5-turbo",
+   "measured": {
+    "generalMeanMs": 380.8,
+    "generalMedianMs": 361.4,
+    "generalTotalMs": 27039.305,
+    "note": "HELM inference_runtime of the hosted API call: network and queueing included, hardware unknown."
+   },
+   "name": "gpt-3.5-turbo",
+   "provider": "openai (recorded by Stanford CRFM HELM finance v1.0.0)",
+   "quality": {
+    "gate": {
+     "min_macro_f1": "0.75000000",
+     "min_per_class_recall": "0.50000000",
+     "passed": true,
+     "specialist_macro_f1": "0.906590",
+     "specialist_min_recall": "0.647059"
+    },
+    "general": {
+     "macroF1": "0.669746",
+     "perLabel": [
+      {
+       "f1": "0.866667",
+       "label": "cancel_transfer",
+       "precision": "1.000000",
+       "recall": "0.764706",
+       "support": 17
+      },
+      {
+       "f1": "0.903226",
+       "label": "contactless_not_working",
+       "precision": "1.000000",
+       "recall": "0.823529",
+       "support": 17
+      },
+      {
+       "f1": "0.000000",
+       "label": "get_physical_card",
+       "precision": "0.000000",
+       "recall": "0.000000",
+       "support": 19
+      },
+      {
+       "f1": "0.909091",
+       "label": "pending_top_up",
+       "precision": "1.000000",
+       "recall": "0.833333",
+       "support": 18
+      }
+     ],
+     "statusCounts": {
+      "abstain": 28,
+      "no_result": 0,
+      "scored": 43,
+      "timeout": 0
+     }
+    },
+    "specialist": {
+     "macroF1": "0.906590",
+     "perLabel": [
+      {
+       "f1": "0.918919",
+       "label": "cancel_transfer",
+       "precision": "0.850000",
+       "recall": "1.000000",
+       "support": 17
+      },
+      {
+       "f1": "0.785714",
+       "label": "contactless_not_working",
+       "precision": "1.000000",
+       "recall": "0.647059",
+       "support": 17
+      },
+      {
+       "f1": "0.974359",
+       "label": "get_physical_card",
+       "precision": "0.950000",
+       "recall": "1.000000",
+       "support": 19
+      },
+      {
+       "f1": "0.947368",
+       "label": "pending_top_up",
+       "precision": "0.900000",
+       "recall": "1.000000",
+       "support": 18
+      }
+     ],
+     "statusCounts": {
+      "abstain": 0,
+      "no_result": 0,
+      "scored": 71,
+      "timeout": 0
+     }
+    }
+   },
+   "revision": "0125",
+   "run": "temperature 0.0, max_tokens 30, 5 in-context examples; 77-way prompt",
+   "timings": {
+    "analysis_host": "Linux x86_64 3.12.16",
+    "general_trace_host": "Stanford CRFM HELM run banking77 v1.0.0",
+    "general_trace_wall_time_ms_total": 27039.305,
+    "provenance": "recorded",
+    "specialist_evaluation_wall_time_ms": 1.782,
+    "specialist_train_wall_time_ms": 19.862
+   }
+  },
+  {
+   "cost": {
+    "baselineFixed": "0.00000000",
+    "baselineInference": "0.00354472",
+    "baselineMissed": 22,
+    "defaultReview": "0.50000000",
+    "evaluatedItems": 71,
+    "forecastVolume": 100000,
+    "horizon": "12 months",
+    "pythonCrossovers": [
+     {
+      "equality": null,
+      "firstStrictSaving": 7407,
+      "outcome": "finite_crossover",
+      "review": "0.25000000"
+     },
+     {
+      "equality": null,
+      "firstStrictSaving": 3787,
+      "outcome": "finite_crossover",
+      "review": "0.50000000"
+     },
+     {
+      "equality": null,
+      "firstStrictSaving": 1915,
+      "outcome": "finite_crossover",
+      "review": "1.00000000"
+     },
+     {
+      "equality": null,
+      "firstStrictSaving": 963,
+      "outcome": "finite_crossover",
+      "review": "2.00000000"
+     }
+    ],
+    "specialistComponents": {
+     "integration": "500.00000000",
+     "labeling": "0.00000000",
+     "training": "100.00000000"
+    },
+    "specialistFixed": "600.00000000",
+    "specialistInference": "0.00000050",
+    "specialistMissed": 0
+   },
+   "evidence": {
+    "calibration": {
+     "bins": [
+      {
+       "accuracy": 0.5,
+       "count": 8,
+       "mean_confidence": 0.3479,
+       "range": [
+        0.2,
+        0.4
+       ]
+      },
+      {
+       "accuracy": 0.8462,
+       "count": 13,
+       "mean_confidence": 0.4567,
+       "range": [
+        0.4,
+        0.6
+       ]
+      },
+      {
+       "accuracy": 1.0,
+       "count": 29,
+       "mean_confidence": 0.7291,
+       "range": [
+        0.6,
+        0.8
+       ]
+      },
+      {
+       "accuracy": 1.0,
+       "count": 21,
+       "mean_confidence": 0.8873,
+       "range": [
+        0.8,
+        1.0
+       ]
+      }
+     ],
+     "brier_score": 0.1216,
+     "correctness_average_precision": 0.9927,
+     "correctness_roc_auc": 0.9231,
+     "expected_calibration_error": 0.2324,
+     "note": "Top-class probability of the TF-IDF logistic regression versus whether that prediction was right. Small bins are noisy at this sample size.",
+     "scored_items": 71
+    },
+    "comparison": {
+     "assumptions": [
+      "Evaluation items are treated as independent draws from one population.",
+      "The general model was run once (temperature 0), so run-to-run variance is not measured.",
+      "Intervals describe sampling error on this evaluation set only; they say nothing about label noise or a shifted request mix."
+     ],
+     "general_macro_f1": {
+      "ci95": [
+       0.683,
+       0.7439
+      ],
+      "point": 0.7197
+     },
+     "items": 71,
+     "macro_f1_difference": {
+      "ci95": [
+       0.1135,
+       0.2496
+      ],
+      "effect_size": "specialist minus general, in macro-F1 points (0 to 1 scale)",
+      "point": 0.1869
+     },
+     "mcnemar_exact": {
+      "only_general_correct": 4,
+      "only_specialist_correct": 21,
+      "p_value_two_sided": 0.000911
+     },
+     "method": "percentile bootstrap over evaluation items, paired resampling",
+     "resamples": 10000,
+     "seed": 20261203,
+     "specialist_macro_f1": {
+      "ci95": [
+       0.8278,
+       0.9696
+      ],
+      "point": 0.9066
+     }
+    },
+    "drift": {
+     "metric": "PSI of label shares: validation gold labels versus evaluation predictions",
+     "psi": 0.1368,
+     "reading": "rule of thumb, not a test: below 0.10 stable, 0.10 to 0.25 watch, above 0.25 investigate"
+    },
+    "replay": {
+     "fixed_cost_gap": 600.0,
+     "max_drawdown_p95": 0.0,
+     "mean_saving_per_request": 0.1584738,
+     "method": "seeded bootstrap replay of recorded per-item outcomes (not a time series)",
+     "net_position_median": 15248.922,
+     "net_position_p05": 15124.922,
+     "paths": 500,
+     "probability_net_positive_at_end": 1.0,
+     "requests_per_path": 100000,
+     "seed": 20261204,
+     "var_style_note": "net_position_p05 is the 5th percentile of the net position after the stated number of requests, a one-sided 95 percent shortfall level."
+    }
+   },
+   "general": [
+    {
+     "label": "get_physical_card",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": "contactless_not_working",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "pending_top_up",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": "cancel_transfer",
+     "status": "scored"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    },
+    {
+     "label": null,
+     "status": "abstain"
+    }
+   ],
+   "id": "gpt-4o",
+   "measured": {
+    "generalMeanMs": 414.4,
+    "generalMedianMs": 339.2,
+    "generalTotalMs": 29419.103,
+    "note": "HELM inference_runtime of the hosted API call: network and queueing included, hardware unknown."
+   },
+   "name": "gpt-4o",
+   "provider": "openai (recorded by Stanford CRFM HELM finance v1.0.0)",
+   "quality": {
+    "gate": {
+     "min_macro_f1": "0.75000000",
+     "min_per_class_recall": "0.50000000",
+     "passed": true,
+     "specialist_macro_f1": "0.906590",
+     "specialist_min_recall": "0.647059"
+    },
+    "general": {
+     "macroF1": "0.719669",
+     "perLabel": [
+      {
+       "f1": "1.000000",
+       "label": "cancel_transfer",
+       "precision": "1.000000",
+       "recall": "1.000000",
+       "support": 17
+      },
+      {
+       "f1": "0.937500",
+       "label": "contactless_not_working",
+       "precision": "1.000000",
+       "recall": "0.882353",
+       "support": 17
+      },
+      {
+       "f1": "0.000000",
+       "label": "get_physical_card",
+       "precision": "0.000000",
+       "recall": "0.000000",
+       "support": 19
+      },
+      {
+       "f1": "0.941176",
+       "label": "pending_top_up",
+       "precision": "1.000000",
+       "recall": "0.888889",
+       "support": 18
+      }
+     ],
+     "statusCounts": {
+      "abstain": 22,
+      "no_result": 0,
+      "scored": 49,
+      "timeout": 0
+     }
+    },
+    "specialist": {
+     "macroF1": "0.906590",
+     "perLabel": [
+      {
+       "f1": "0.918919",
+       "label": "cancel_transfer",
+       "precision": "0.850000",
+       "recall": "1.000000",
+       "support": 17
+      },
+      {
+       "f1": "0.785714",
+       "label": "contactless_not_working",
+       "precision": "1.000000",
+       "recall": "0.647059",
+       "support": 17
+      },
+      {
+       "f1": "0.974359",
+       "label": "get_physical_card",
+       "precision": "0.950000",
+       "recall": "1.000000",
+       "support": 19
+      },
+      {
+       "f1": "0.947368",
+       "label": "pending_top_up",
+       "precision": "0.900000",
+       "recall": "1.000000",
+       "support": 18
+      }
+     ],
+     "statusCounts": {
+      "abstain": 0,
+      "no_result": 0,
+      "scored": 71,
+      "timeout": 0
+     }
+    }
+   },
+   "revision": "2024-05-13",
+   "run": "temperature 0.0, max_tokens 30, 5 in-context examples; 77-way prompt",
+   "timings": {
+    "analysis_host": "Linux x86_64 3.12.16",
+    "general_trace_host": "Stanford CRFM HELM run banking77 v1.0.0",
+    "general_trace_wall_time_ms_total": 29419.103,
+    "provenance": "recorded",
+    "specialist_evaluation_wall_time_ms": 1.749,
+    "specialist_train_wall_time_ms": 19.969
+   }
+  }
+ ],
+ "sources": {
+  "banking77/LICENSE": {
+   "sha256": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+   "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/LICENSE"
+  },
+  "banking77/test.csv": {
+   "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+   "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/test.csv"
+  },
+  "banking77/train.csv": {
+   "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+   "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/train.csv"
+  },
+  "helm/openai_gpt-3.5-turbo-0125/display_predictions.json": {
+   "sha256": "bc52bec21a4dbc4220f77c5ad3beb8fc7f2db39ed7e1a0e5cce402f01fe763c6",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-3.5-turbo-0125/display_predictions.json"
+  },
+  "helm/openai_gpt-3.5-turbo-0125/instances.json": {
+   "sha256": "4df1a7149f4b0c74a744f9c0a6beaf927a240adb0b1210ea0fc87d66b796e6df",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-3.5-turbo-0125/instances.json"
+  },
+  "helm/openai_gpt-3.5-turbo-0125/run_spec.json": {
+   "sha256": "6b1981ea0d76d031f546b160df315eafab0caa759d759367ea0b5a0996bcc159",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-3.5-turbo-0125/run_spec.json"
+  },
+  "helm/openai_gpt-4o-2024-05-13/display_predictions.json": {
+   "sha256": "058e3299f7221b6c06ec5fc1df5893a8a7552dfb9d8db9f9c3d6ef2b6942e857",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-2024-05-13/display_predictions.json"
+  },
+  "helm/openai_gpt-4o-2024-05-13/instances.json": {
+   "sha256": "4df1a7149f4b0c74a744f9c0a6beaf927a240adb0b1210ea0fc87d66b796e6df",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-2024-05-13/instances.json"
+  },
+  "helm/openai_gpt-4o-2024-05-13/run_spec.json": {
+   "sha256": "f1e227320625320f048d8a1471a55ca517f13d2a8d1b87188e9ed9cc97b338f8",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-2024-05-13/run_spec.json"
+  },
+  "helm/openai_gpt-4o-mini-2024-07-18/display_predictions.json": {
+   "sha256": "f1f9be486e76d506288c01a38d3afd41da3701266fea7e157aa621b8d2eb96b7",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-mini-2024-07-18/display_predictions.json"
+  },
+  "helm/openai_gpt-4o-mini-2024-07-18/instances.json": {
+   "sha256": "4df1a7149f4b0c74a744f9c0a6beaf927a240adb0b1210ea0fc87d66b796e6df",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-mini-2024-07-18/instances.json"
+  },
+  "helm/openai_gpt-4o-mini-2024-07-18/run_spec.json": {
+   "sha256": "255ca63402ea8f73892c379f897f5e362863ab45741a4ceabab54d48c7a24b6c",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-mini-2024-07-18/run_spec.json"
+  },
+  "litellm/model_prices_and_context_window.json": {
+   "sha256": "94aa57af1bfbe6a9023e5bdec565e854e707b31c6dd6aaf3a6bdc62141a3988e",
+   "url": "https://raw.githubusercontent.com/BerriAI/litellm/d81f64696da67d3f02e02ff9430b6dc9bcb75f49/model_prices_and_context_window.json"
+  }
+ },
+ "splits": {
+  "evaluation": 71,
+  "train": 350,
+  "validation": 97
+ },
+ "task": "banking-intent-routing",
+ "trainRowsDroppedForOverlap": 0
+}
