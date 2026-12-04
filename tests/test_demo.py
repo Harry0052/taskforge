@@ -19,8 +19,8 @@ def test_demo_writes_a_traceable_report(tmp_path: Path, capsys: pytest.CaptureFi
     assert code == 0
     summary = json.loads(captured.out)
     assert summary["status"] == "demo-complete"
-    assert summary["equality_requests"] == 4000
-    assert summary["first_strict_saving_request"] == 4001
+    assert summary["equality_requests"] is None
+    assert summary["first_strict_saving_request"] == 3548
     assert summary["eligible"] is True
     assert summary["currency"] == "USD"
     assert str(tmp_path / "report.md") in captured.err
@@ -28,7 +28,7 @@ def test_demo_writes_a_traceable_report(tmp_path: Path, capsys: pytest.CaptureFi
     report = json.loads((tmp_path / "report.json").read_text(encoding="utf-8"))
     markdown = (tmp_path / "report.md").read_text(encoding="utf-8")
     example = report["example"]["item_id"]
-    assert example in (DATA / "dataset.json").read_text(encoding="utf-8")
+    assert example in (DATA / "banking" / "dataset.json").read_text(encoding="utf-8")
     assert example in markdown
     assert "Analyst-supplied" in markdown
     assert "Recorded timings" in markdown

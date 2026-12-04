@@ -1,10 +1,38 @@
 # Validation
 
-**Date:** 2026-11-23  
-**Host:** Linux 6.12.113+ x86_64, glibc 2.39, Python 3.12.3, GCC 13.3.0  
-**Scope:** synthetic TaskForge fixture only. No external labeled dataset and no hosted model.
+**Date:** 2026-12-04 · **Host:** Linux x86_64, CPython 3.12.3, scikit-learn 1.9.1 (pinned).
 
-## Acceptance evidence
+## Real-data validation (0.2.0)
+
+Ground truth is the Banking77 gold label on 71 held-out test rows. Nothing in the demo is simulated: the specialist is trained here, the general-model answers are real recorded outputs, and the only modelled quantities are the dollar assumptions listed in `docs/data-sources.md`.
+
+| Check | Result (gpt-4o-mini trace, default profile) |
+| --- | --- |
+| Specialist macro-F1 on the locked evaluation set | 0.9066, bootstrap 95% CI 0.828 to 0.970 (10,000 paired resamples, seed 20261203) |
+| General model macro-F1, same rows | 0.7041, 95% CI 0.660 to 0.736 |
+| Difference (specialist minus general) | 0.2025, 95% CI 0.126 to 0.270; exact McNemar p = 0.00031 (23 rows only the specialist got right, 4 only the general model) |
+| Per-class recall, specialist | cancel_transfer 1.000 (17), contactless_not_working 0.647 (17), get_physical_card 1.000 (19), pending_top_up 1.000 (18). Gate: macro-F1 at least 0.75 and every recall at least 0.50: passed |
+| Per-class recall, general | 0.941, 0.882, 0.000, 0.833. Its 24 unrouted rows (19 are all of `get_physical_card`) stay in the denominator |
+| Same quality, other models | gpt-3.5-turbo general macro-F1 0.6697, gpt-4o 0.7197; specialist unchanged at 0.9066 |
+| Analytic crossover reproduced | Python `Decimal` engine and the browser's exact BigInt calculator agree: first strict saving at request 3,548 (review 0.50), 7,092 (0.25), 1,775 (1.00), 888 (2.00). `demo/e2e` asserts the browser against the Python values |
+| Quality frozen while the review price moves | Same macro-F1 string at every price (`tests/test_banking.py`) |
+| Calibration (top-class probability vs correct) | ECE 0.232, Brier 0.122, correctness ROC AUC 0.923, average precision 0.993. Under-confident: bins at 0.6 to 1.0 were 100% correct |
+| Counterfactual replay | 500 seeded bootstrap paths of 100,000 recorded-outcome requests: net position positive in 100% of paths, 5th percentile about 16,186 USD at default assumptions. It is a bootstrap of the 71 outcomes, not a time series |
+| Drift | PSI between validation gold labels and evaluation predictions 0.137 ("watch" on the usual rule of thumb) |
+| No look-ahead | Permuting every evaluation label leaves the trained coefficients and the confidence cutoff identical (`test_evaluation_labels_cannot_reach_training`). The cutoff is frozen on validation only |
+| Data integrity | SHA-256 of every raw source is pinned; derived files are rebuilt and compared in CI (`scripts/fetch_data.py --check`); the manifest hashes are tested |
+
+### Limits (read before trusting the dollars)
+
+- n = 71 evaluation rows, 17 to 19 per class. The intervals are wide and say nothing about label noise or a different request mix.
+- Banking77 labels are noisy. All 19 `get_physical_card` rows were answered by gpt-4o-mini with PIN intents (`change_pin`, `passcode_forgotten`) and so counted as unrouted. The specialist learns the dataset's convention. Part of its edge is convention, not language understanding. On the other three labels the general model's recalls are 0.83 to 0.94 against the specialist's 0.65 to 1.00, so the specialist's edge is concentrated in `get_physical_card`.
+- The general model was prompted with 77 intents, not four. A four-way prompt would probably score higher. It was run once at temperature 0.
+- Only unrouted rows are charged a review in the cost model. A scored but misrouted request costs nothing, which favours any system that never abstains, as this specialist does at its frozen cutoff (cutoff 0.0).
+- The crossover depends mostly on the review price: token prices are tiny (gpt-4o-mini about 0.0001 USD per request).
+
+## Synthetic-fixture checks (0.1.0, still passing)
+
+### Acceptance evidence on the synthetic validator fixtures
 
 | Check | Tolerance | Result |
 | --- | --- | --- |

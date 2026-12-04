@@ -50,14 +50,14 @@ def build_parser() -> argparse.ArgumentParser:
     )
     demo = sub.add_parser(
         "demo",
-        help="Train on the shipped sample, align the frozen general-model trace, and write a report",
-    )
-    demo.add_argument("--dataset", type=Path, help="Defaults to the shipped synthetic work orders")
-    demo.add_argument(
-        "--trace", type=Path, help="Defaults to the recorded lexical-generalist trace"
+        help="Train on the shipped Banking77 task, align a recorded general-model trace, and write a report",
     )
     demo.add_argument(
-        "--costs", type=Path, help="Defaults to the modeled 60 / 0.020 / 0.005 profile"
+        "--dataset", type=Path, help="Defaults to the shipped Banking77 four-label task"
+    )
+    demo.add_argument("--trace", type=Path, help="Defaults to the recorded gpt-4o-mini trace")
+    demo.add_argument(
+        "--costs", type=Path, help="Defaults to the gpt-4o-mini profile at review price 0.50"
     )
     demo.add_argument(
         "--output",
@@ -97,9 +97,10 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if args.command == "demo":
             data = Path(__file__).resolve().parent / "data"
-            dataset = args.dataset or data / "dataset.json"
-            trace = args.trace or data / "general_trace.json"
-            costs = args.costs or data / "costs" / "demo.json"
+            bank = data / "banking"
+            dataset = args.dataset or bank / "dataset.json"
+            trace = args.trace or bank / "traces" / "gpt-4o-mini.json"
+            costs = args.costs or bank / "costs" / "gpt-4o-mini-review-050.json"
             result = analyze_paths(dataset, trace, costs)
             paths = write_report(result, args.output)
             crossover = result["costs"]["crossover"]

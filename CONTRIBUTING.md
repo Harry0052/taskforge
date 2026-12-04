@@ -15,11 +15,11 @@ taskforge demo --output reports/demo
 
 ## Scope
 
-Changes should keep one four-label task, one CPU specialist, and the pinned general-model trace. Hosted APIs, general-model training, and decisions about workers or facilities staff stay out.
+Changes should keep four labels per task, one CPU specialist, and recorded general-model traces. Hosted APIs, general-model training, and decisions about workers or facilities staff stay out.
 
-## Fixtures
+## Fixtures and data
 
-Text in `src/taskforge/data/` is original synthetic copy under the MIT license. Do not add a third-party corpus, a model weight file, or a real work order. After changing the generator, run `python scripts/generate_fixtures.py` and commit the new checksums in `manifest.json`. That refreshes recorded wall times.
+Files under `src/taskforge/data/banking/` and `demo/public/data/` are generated: change `scripts/fetch_data.py` or `scripts/build_demo_data.py` and rerun them, never edit by hand. New sources need a license, a pinned SHA-256 in `data/sources.lock.json` and an entry in `docs/data-sources.md`. The synthetic files directly under `src/taskforge/data/` are validator test inputs only.
 
 ## Reports
 
