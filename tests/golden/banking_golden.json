@@ -1,0 +1,101 @@
+{
+ "source": "Banking77 test split rows (CC BY 4.0) with recorded gpt-4o-mini HELM outputs; see src/taskforge/data/banking/manifest.json",
+ "cases": [
+  {
+   "item_id": "b77-test-00641",
+   "text": "My card was topped this morning but I can't see the funds. Why didn't it complete?",
+   "gold": "pending_top_up",
+   "specialist_label": "pending_top_up",
+   "general_label": null,
+   "general_status": "abstain"
+  },
+  {
+   "item_id": "b77-test-00661",
+   "text": "top up did not complete",
+   "gold": "pending_top_up",
+   "specialist_label": "pending_top_up",
+   "general_label": null,
+   "general_status": "abstain"
+  },
+  {
+   "item_id": "b77-test-00666",
+   "text": "OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?",
+   "gold": "pending_top_up",
+   "specialist_label": "pending_top_up",
+   "general_label": null,
+   "general_status": "abstain"
+  },
+  {
+   "item_id": "b77-test-00687",
+   "text": "I would like to revert a transaction I did this morning",
+   "gold": "cancel_transfer",
+   "specialist_label": "cancel_transfer",
+   "general_label": null,
+   "general_status": "abstain"
+  },
+  {
+   "item_id": "b77-test-01240",
+   "text": "What do I do with my card PIN?",
+   "gold": "get_physical_card",
+   "specialist_label": "get_physical_card",
+   "general_label": null,
+   "general_status": "abstain"
+  },
+  {
+   "item_id": "b77-test-01242",
+   "text": "I do not have my pin",
+   "gold": "get_physical_card",
+   "specialist_label": "get_physical_card",
+   "general_label": null,
+   "general_status": "abstain"
+  },
+  {
+   "item_id": "b77-test-00563",
+   "text": "I don't know what's wrong, my contactless stopped working. Tried it in a few different places today and it didn't work in any of them.",
+   "gold": "contactless_not_working",
+   "specialist_label": "contactless_not_working",
+   "general_label": "contactless_not_working",
+   "general_status": "scored"
+  },
+  {
+   "item_id": "b77-test-00564",
+   "text": "How do I get the contactless feature to work for my card?",
+   "gold": "contactless_not_working",
+   "specialist_label": "contactless_not_working",
+   "general_label": "contactless_not_working",
+   "general_status": "scored"
+  },
+  {
+   "item_id": "b77-test-00565",
+   "text": "I tried to pay contactless at the bus today and it didn't work. Any ideas why?",
+   "gold": "contactless_not_working",
+   "specialist_label": "contactless_not_working",
+   "general_label": "contactless_not_working",
+   "general_status": "scored"
+  },
+  {
+   "item_id": "b77-test-00562",
+   "text": "what is required documents for new card process ?",
+   "gold": "contactless_not_working",
+   "specialist_label": "pending_top_up",
+   "general_label": "get_physical_card",
+   "general_status": "scored"
+  },
+  {
+   "item_id": "b77-test-00566",
+   "text": "I've been unable to pay contactless with my card for over a week now. Is there a way to fix this issue?",
+   "gold": "contactless_not_working",
+   "specialist_label": "cancel_transfer",
+   "general_label": "contactless_not_working",
+   "general_status": "scored"
+  },
+  {
+   "item_id": "b77-test-00570",
+   "text": "For some reason my contactless has stopped working. I don't know what the problem is. What can I do?",
+   "gold": "contactless_not_working",
+   "specialist_label": "get_physical_card",
+   "general_label": "contactless_not_working",
+   "general_status": "scored"
+  }
+ ]
+}

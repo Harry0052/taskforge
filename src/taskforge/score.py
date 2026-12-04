@@ -16,6 +16,7 @@ _SIX = Decimal("0.000001")
 
 def score_predictions(
     rows: list[dict[str, Any]],
+    labels: tuple[str, ...] | list[str] = LABELS,
     *,
     gold_key: str = "gold",
     label_key: str = "predicted_label",
@@ -27,7 +28,7 @@ def score_predictions(
     per_label: list[dict[str, Any]] = []
     f1_sum = Decimal(0)
     recalls: list[Decimal] = []
-    for label in LABELS:
+    for label in labels:
         support = sum(1 for row in rows if row[gold_key] == label)
         true_positives = sum(
             1
@@ -60,7 +61,7 @@ def score_predictions(
     status_counts = {status: 0 for status in ("scored", "abstain", "timeout", "no_result")}
     for row in rows:
         status_counts[row[status_key]] = status_counts.get(row[status_key], 0) + 1
-    macro = f1_sum / Decimal(len(LABELS))
+    macro = f1_sum / Decimal(len(labels))
     return {
         "evaluated_items": len(rows),
         "macro_f1": _text(macro),

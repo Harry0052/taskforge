@@ -1,0 +1,3639 @@
+{
+ "items": [
+  {
+   "item_id": "b77-train-01782",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-e1ca7cf0bb70",
+   "text": "Should i uninstall the app before i try it again?"
+  },
+  {
+   "item_id": "b77-train-01783",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-d8d9558ee279",
+   "text": "How come when I tried to pay contactless at the bus it didnt work?"
+  },
+  {
+   "item_id": "b77-train-01784",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-4e2a6bf00f4c",
+   "text": "Why is my contactless not working?"
+  },
+  {
+   "item_id": "b77-train-01785",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-8efe6b59a16c",
+   "text": "My contactless payments don't work."
+  },
+  {
+   "item_id": "b77-train-01786",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-b25fbbb33496",
+   "text": "how many days processing new card?"
+  },
+  {
+   "item_id": "b77-train-01787",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-22bb6b36c7ea",
+   "text": "I'm confused. My contactless is suddenly not working anywhere that I try to use it. How do I fix it?"
+  },
+  {
+   "item_id": "b77-train-01788",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-898aa00c2204",
+   "text": "Would reinstalling the app solve the problem?"
+  },
+  {
+   "item_id": "b77-train-01789",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-0904931f36aa",
+   "text": "I've tried using my contactless in several locations today and it's not working anywhere. It seemed fine before. How do I get it to work again?"
+  },
+  {
+   "item_id": "b77-train-01790",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-544626d19003",
+   "text": "What do I have to do to get the contactless to work?"
+  },
+  {
+   "item_id": "b77-train-01791",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-b1c311aaae62",
+   "text": "The terminal I paid at wouldn't take my card. Is something wrong?"
+  },
+  {
+   "item_id": "b77-train-01792",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-1b844110cfaf",
+   "text": "Why wasn't my contactless accepted at the metro?"
+  },
+  {
+   "item_id": "b77-train-01793",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-095217366470",
+   "text": "Can I make a contactless payments?"
+  },
+  {
+   "item_id": "b77-train-01794",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-82d885ad1b66",
+   "text": "I can't get a contactless payment to work."
+  },
+  {
+   "item_id": "b77-train-01795",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-90ebcd82fc46",
+   "text": "Contactless payments need to be enabled for my card."
+  },
+  {
+   "item_id": "b77-train-01796",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-3b4c0968cd93",
+   "text": "Help me to set up contactless payments."
+  },
+  {
+   "item_id": "b77-train-01797",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-d108a08b29e2",
+   "text": "My contactless stopped working today for no good reason. It's not working no matter where I try to use it. Can you please help me fix it?"
+  },
+  {
+   "item_id": "b77-train-01798",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-7b94415d3b1f",
+   "text": "I'm confused ass to why my contactless is not working."
+  },
+  {
+   "item_id": "b77-train-01799",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-958b0ececdf8",
+   "text": "I need help fixing my contactless. It's not working anywhere I go today."
+  },
+  {
+   "item_id": "b77-train-01800",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-6bbcf94c5365",
+   "text": "The contactless payments are not working."
+  },
+  {
+   "item_id": "b77-train-01801",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-132dcd6cf749",
+   "text": "how to get new card?"
+  },
+  {
+   "item_id": "b77-train-01802",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-af300a2a2cf3",
+   "text": "How do I troubleshoot my contactless?"
+  },
+  {
+   "item_id": "b77-train-01803",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-936dcd6a43e7",
+   "text": "How can I fix my contactless?"
+  },
+  {
+   "item_id": "b77-train-01804",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-53d60a48e14e",
+   "text": "Any charges applicable for new card?"
+  },
+  {
+   "item_id": "b77-train-01805",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-16dc943217b2",
+   "text": "I have a contactless that's broken."
+  },
+  {
+   "item_id": "b77-train-01806",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-a7a789f16c55",
+   "text": "My contactless is non-functional."
+  },
+  {
+   "item_id": "b77-train-01807",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-37e2b1fcd20c",
+   "text": "How can i get new card?"
+  },
+  {
+   "item_id": "b77-train-01808",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-10a3c634d347",
+   "text": "My contactless stopped working today no matter where I try to use it. How do I get it to start working again?"
+  },
+  {
+   "item_id": "b77-train-01809",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-c2fbb1ce7918",
+   "text": "How do I troubleshoot when contactless doesn't work?"
+  },
+  {
+   "item_id": "b77-train-01810",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-b0b9517437a6",
+   "text": "How can I fix my card if the contactless function didn't work this morning?"
+  },
+  {
+   "item_id": "b77-train-01811",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-a126c15e06c4",
+   "text": "I was trying to use contactless earlier, but it didn't work."
+  },
+  {
+   "item_id": "b77-train-01812",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-e3f807164b3d",
+   "text": "Why wouldn't my contactless work for the metro?"
+  },
+  {
+   "item_id": "b77-train-01813",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-52e1be558199",
+   "text": "Are my contactless settings correct? I tried to use it today but it wasn't working."
+  },
+  {
+   "item_id": "b77-train-01814",
+   "label": "contactless_not_working",
+   "split": "validation",
+   "template_family": "fam-e6d76b2a76d0",
+   "text": "I am having problems with my contactless."
+  },
+  {
+   "item_id": "b77-train-01815",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-f479e3374693",
+   "text": "I am having issues using contactless payments, could my card be damaged?"
+  },
+  {
+   "item_id": "b77-train-01816",
+   "label": "contactless_not_working",
+   "split": "train",
+   "template_family": "fam-1859d468e67f",
+   "text": "What is the reason when I tried to pay contactless at the bus, it didnt work?"
+  },
+  {
+   "item_id": "b77-train-01928",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-cd8e62d75c18",
+   "text": "How long does a top-up take to go through?"
+  },
+  {
+   "item_id": "b77-train-01929",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-6e7f17ac9026",
+   "text": "I am under the impression that my top up is still pending"
+  },
+  {
+   "item_id": "b77-train-01930",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-f298a936e7a8",
+   "text": "How long will it take for my money to be deposited?"
+  },
+  {
+   "item_id": "b77-train-01931",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-4d1eb6340180",
+   "text": "i put money on my card and i dont see it on the balance"
+  },
+  {
+   "item_id": "b77-train-01932",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-30f918262b09",
+   "text": "I have a top-up that's still pending and wanted to know about it."
+  },
+  {
+   "item_id": "b77-train-01933",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-bc327fb73599",
+   "text": "It is still pending, I am still waiting. Your system just shows my top-up as pending. What is happening?"
+  },
+  {
+   "item_id": "b77-train-01934",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-f75d16ab95e7",
+   "text": "Why is my top up not completing?"
+  },
+  {
+   "item_id": "b77-train-01935",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-24e7565a731e",
+   "text": "What if my top up doesn't go through?"
+  },
+  {
+   "item_id": "b77-train-01936",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-8ca7bd0e0510",
+   "text": "Sort your top up out please! It's been pending since an hour already, can you please make this go through asap I really need the money"
+  },
+  {
+   "item_id": "b77-train-01937",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-3c422a96b5d4",
+   "text": "Says that my top-up is incomplete?"
+  },
+  {
+   "item_id": "b77-train-01938",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-bd5c3dbc23ad",
+   "text": "It appears my top-up is still pending."
+  },
+  {
+   "item_id": "b77-train-01939",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-c43563da8de9",
+   "text": "My top up did not go through yet."
+  },
+  {
+   "item_id": "b77-train-01940",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-d81dbff0e3aa",
+   "text": "Seems like my top-up has not gone through"
+  },
+  {
+   "item_id": "b77-train-01941",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-915df89e8389",
+   "text": "How long will my top-up stay pending?"
+  },
+  {
+   "item_id": "b77-train-01942",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-89bcbd5c719d",
+   "text": "I think my top up is still pending?"
+  },
+  {
+   "item_id": "b77-train-01943",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-7278bd6b7d46",
+   "text": "Something is wrong with the top up! I'm a regular customer and use your service all the time, usually this works but now it just shows up as pending"
+  },
+  {
+   "item_id": "b77-train-01944",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-87bb1b081190",
+   "text": "why isn't my top-up going through?"
+  },
+  {
+   "item_id": "b77-train-01945",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-9577d4120932",
+   "text": "I topped up but it isn't in my account"
+  },
+  {
+   "item_id": "b77-train-01946",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-5a11af546f81",
+   "text": "When will my top-up happen?"
+  },
+  {
+   "item_id": "b77-train-01947",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-609d3051320d",
+   "text": "My top up has been pending for an hour already, and I really need this to go through as soon as possible.  Can you help?"
+  },
+  {
+   "item_id": "b77-train-01948",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-92f0d98688d1",
+   "text": "What is the reason my top-up is still pending?"
+  },
+  {
+   "item_id": "b77-train-01949",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-fb2cf54b95d4",
+   "text": "how long does it take to reflect in my balance a top up"
+  },
+  {
+   "item_id": "b77-train-01950",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-8b50ece76219",
+   "text": "My top-up is taking a while to process!"
+  },
+  {
+   "item_id": "b77-train-01951",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-6d91863da85b",
+   "text": "My top up is incomplete."
+  },
+  {
+   "item_id": "b77-train-01952",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-f59ab54fb0b4",
+   "text": "My top-up funds aren't available yet."
+  },
+  {
+   "item_id": "b77-train-01953",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-59f01e100293",
+   "text": "Why hasn't my top-up finished pending yet?"
+  },
+  {
+   "item_id": "b77-train-01954",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-bcc588c80426",
+   "text": "Where are my funds? I topped off my car but it didn't seem to complete."
+  },
+  {
+   "item_id": "b77-train-01955",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-b30e24026456",
+   "text": "I tried to top up, but the funds show up as pending. I thought it was instant?"
+  },
+  {
+   "item_id": "b77-train-01956",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-fb0ec78e8b11",
+   "text": "I tried to top up, but it didn't finish."
+  },
+  {
+   "item_id": "b77-train-01957",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-48b58fe598ba",
+   "text": "Should my top-up be completed by now?"
+  },
+  {
+   "item_id": "b77-train-01958",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-d936b3945650",
+   "text": "My top up did not complete."
+  },
+  {
+   "item_id": "b77-train-01959",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-f81059b6741a",
+   "text": "Why hasnt my top up gone through yet?? I thought it was suppose to be instant? Am I wrong? Why is it still pending?"
+  },
+  {
+   "item_id": "b77-train-01960",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-77ecbcea036a",
+   "text": "I topped up and went to buy something, but it says that my funds are pending. Is there a way to quicken this process?"
+  },
+  {
+   "item_id": "b77-train-01961",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-4ab50cddc4ac",
+   "text": "When will my top up be approved?"
+  },
+  {
+   "item_id": "b77-train-01962",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-d09ee5e0b541",
+   "text": "My top-up didn't go through; it still says pending. What's up with that?"
+  },
+  {
+   "item_id": "b77-train-01963",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-ef588eda61f3",
+   "text": "I can't find the money I just added to my account."
+  },
+  {
+   "item_id": "b77-train-01964",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-e4075ce74fb1",
+   "text": "What does it mean if my top-up has not gone through?"
+  },
+  {
+   "item_id": "b77-train-01965",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-adfb25d783c2",
+   "text": "My top up hasn't gone through yet, why?"
+  },
+  {
+   "item_id": "b77-train-01966",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-70ed37c3f002",
+   "text": "I've been waiting for a top up to come through for over an hour and I need the funds now."
+  },
+  {
+   "item_id": "b77-train-01967",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-b998ee7b56d9",
+   "text": "Hello, I am a new customer, and just tried topping up for the first time. According to your information, the transaction should be instant - why does it still show as pending?"
+  },
+  {
+   "item_id": "b77-train-01968",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-be545c7da09a",
+   "text": "I attempted to top up my account but it's been frozen in a pending state for well over an hour now! Is this normal? I'm a new customer and this is my first time doing this. I assumed it would be done quicker than this."
+  },
+  {
+   "item_id": "b77-train-01969",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-564ff5552173",
+   "text": "My account is  new  why can I  not top up"
+  },
+  {
+   "item_id": "b77-train-01970",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-aae7273ea36e",
+   "text": "Help, I don't see my money i just added."
+  },
+  {
+   "item_id": "b77-train-01971",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-8389fec26016",
+   "text": "What happened to my Top-Up? It's not reflected."
+  },
+  {
+   "item_id": "b77-train-01972",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-cffbc1283f58",
+   "text": "I'm waiting on a top-up, its still pending"
+  },
+  {
+   "item_id": "b77-train-01973",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-0e4313782a18",
+   "text": "I'm a new customer and tried topping up today for the first time. It's still pending and doesn't seem to be working. I need to get this fixed."
+  },
+  {
+   "item_id": "b77-train-01974",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-32f52bf99388",
+   "text": "Needed gas, been delayed for half an hour.Please fix it!"
+  },
+  {
+   "item_id": "b77-train-01975",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-dc8386622444",
+   "text": "Yesterday I topped up my card. Why didn't it complete as it still pending?"
+  },
+  {
+   "item_id": "b77-train-01976",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-2c63a254c9a7",
+   "text": "Tell my why my top-up is pending."
+  },
+  {
+   "item_id": "b77-train-01977",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-6b0a68970fcd",
+   "text": "How long should I wait for top up go go through ?"
+  },
+  {
+   "item_id": "b77-train-01978",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-6617b8b1f817",
+   "text": "Top-up is loaded into the card and no update."
+  },
+  {
+   "item_id": "b77-train-01979",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-ace0c2d021c6",
+   "text": "My top-up seems to be pending for a long time?"
+  },
+  {
+   "item_id": "b77-train-01980",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-64cb6902284f",
+   "text": "I already paid to top-up but the funds aren't available yet, where are they?"
+  },
+  {
+   "item_id": "b77-train-01981",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-ddf2001b5351",
+   "text": "What do I do if my top-up has not gone through?"
+  },
+  {
+   "item_id": "b77-train-01982",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-7817e481e210",
+   "text": "My top-up hasn't gone through"
+  },
+  {
+   "item_id": "b77-train-01983",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-5ddc61d928f0",
+   "text": "Is my top up not working?"
+  },
+  {
+   "item_id": "b77-train-01984",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-126dc47d3212",
+   "text": "My top up is pending still"
+  },
+  {
+   "item_id": "b77-train-01985",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-86b341eac1da",
+   "text": "Why has my top up not gone through yet?"
+  },
+  {
+   "item_id": "b77-train-01986",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-d47a48c7424b",
+   "text": "Hi, I tried topping up for the first time today (I'm a new customer), and the transaction has shown as pending for the last half an hour. Can you fix it?"
+  },
+  {
+   "item_id": "b77-train-01987",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-824bb34b37da",
+   "text": "My top up says it is still pending"
+  },
+  {
+   "item_id": "b77-train-01988",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-5d802ef2e453",
+   "text": "I topped up about half an hour ago and the charge is still pending. I'm a new customer and today is my first time doing this. Can you fix it? It doesn't seem to be working."
+  },
+  {
+   "item_id": "b77-train-01989",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-cd98b7509eb4",
+   "text": "How long does it take for my top up to clear?"
+  },
+  {
+   "item_id": "b77-train-01990",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-e012d03ef0e2",
+   "text": "how long should i expect to wait when i add money"
+  },
+  {
+   "item_id": "b77-train-01991",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-b6e23391df8d",
+   "text": "I'm still waiting for the top-up!"
+  },
+  {
+   "item_id": "b77-train-01992",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-f342603fdfa1",
+   "text": "Is there a problem with the top up system? My transaction hasn't gone through properly"
+  },
+  {
+   "item_id": "b77-train-01993",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-5bcd9138d2bc",
+   "text": "How long will my top-up be pending?"
+  },
+  {
+   "item_id": "b77-train-01994",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-c1f8bc6259ca",
+   "text": "I believe my top up is still pending"
+  },
+  {
+   "item_id": "b77-train-01995",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-677631c25ae5",
+   "text": "Why hasn't my top up gone through?"
+  },
+  {
+   "item_id": "b77-train-01996",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-ff0298ad4621",
+   "text": "Why is  my  top  up for  my  new account  not  instant"
+  },
+  {
+   "item_id": "b77-train-01997",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-8c234e344075",
+   "text": "My money hasn't been deposited yet. When will it be?"
+  },
+  {
+   "item_id": "b77-train-01998",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-79ddd949252e",
+   "text": "I'm still waiting for my top-up to go through"
+  },
+  {
+   "item_id": "b77-train-01999",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-4b43bfb80f5f",
+   "text": "How long after a failed topup will funds refurn to account"
+  },
+  {
+   "item_id": "b77-train-02000",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-6a1bd4bca2d8",
+   "text": "My top is still pending."
+  },
+  {
+   "item_id": "b77-train-02001",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-f6289762f323",
+   "text": "My top-up hasn't happened yet."
+  },
+  {
+   "item_id": "b77-train-02002",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-fdecf3a22d04",
+   "text": "Has my top up gone through?"
+  },
+  {
+   "item_id": "b77-train-02003",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-bc8089807005",
+   "text": "How long does it take for a top-up?"
+  },
+  {
+   "item_id": "b77-train-02004",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-06680e522c97",
+   "text": "I used my card to top up but it's saying it is still pending. What does this mean?"
+  },
+  {
+   "item_id": "b77-train-02005",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-c13e18b60cfb",
+   "text": "When will my top-up go through?"
+  },
+  {
+   "item_id": "b77-train-02006",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-ece71d026928",
+   "text": "How long does it take for a top up to go through"
+  },
+  {
+   "item_id": "b77-train-02007",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-da3ff112e054",
+   "text": "i have a pending top-up"
+  },
+  {
+   "item_id": "b77-train-02008",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-d50fac893a96",
+   "text": "Why is the top-up I made still pending."
+  },
+  {
+   "item_id": "b77-train-02009",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-f6c596d0756c",
+   "text": "My top-up is still pending"
+  },
+  {
+   "item_id": "b77-train-02010",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-f6c596d0756c",
+   "text": "My top up is still pending"
+  },
+  {
+   "item_id": "b77-train-02011",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-e4b522dec736",
+   "text": "My top-up is taking a very long time to complete."
+  },
+  {
+   "item_id": "b77-train-02012",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-d8cd4b220836",
+   "text": "I do not think the pop up went through yet."
+  },
+  {
+   "item_id": "b77-train-02013",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-938750850303",
+   "text": "how long are my top ups pending"
+  },
+  {
+   "item_id": "b77-train-02014",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-ca14883a71b2",
+   "text": "Did I do something incorrectly? Where is my top-up?"
+  },
+  {
+   "item_id": "b77-train-02015",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-677631c25ae5",
+   "text": "Why hasn't my top-up gone through?"
+  },
+  {
+   "item_id": "b77-train-02016",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-4579d70ab76b",
+   "text": "Should my top up still be pending?"
+  },
+  {
+   "item_id": "b77-train-02017",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-982751a0a05c",
+   "text": "top up is still pending"
+  },
+  {
+   "item_id": "b77-train-02018",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-bec21d301add",
+   "text": "I have been waiting for my top-up to complete and it still hasn't gone through."
+  },
+  {
+   "item_id": "b77-train-02019",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-807be42d7d5a",
+   "text": "Im trying to top up my card but it's still pending and it's been an hour. Is there any way to make it go through faster? Do I not have enough?"
+  },
+  {
+   "item_id": "b77-train-02020",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-fe7b7ed76a0a",
+   "text": "Please explain why my top-up hasn't been processed yet?"
+  },
+  {
+   "item_id": "b77-train-02021",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-3a1f3501dc39",
+   "text": "Why can't I see my funds after I topped up?"
+  },
+  {
+   "item_id": "b77-train-02022",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-7817e481e210",
+   "text": "My top up hasn't gone through"
+  },
+  {
+   "item_id": "b77-train-02023",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-200f76d964d5",
+   "text": "I'm pretty sure my top up is still pending."
+  },
+  {
+   "item_id": "b77-train-02024",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-ba5fdbf50199",
+   "text": "When will my top-up be completed?"
+  },
+  {
+   "item_id": "b77-train-02025",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-889809355a03",
+   "text": "My top up keeps showing pending?  How long will things be like this?  Days, weeks, months?  I need the money quite urgently for an important coffee purchase, can you please let me know when top up will work?"
+  },
+  {
+   "item_id": "b77-train-02026",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-a8b3db07ee17",
+   "text": "I think something is wrong with your top up.  I've been waiting a little over an hour for this to go through, can you send it through for me?"
+  },
+  {
+   "item_id": "b77-train-02027",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-38e76bdcc220",
+   "text": "How long do top-ups take to go through"
+  },
+  {
+   "item_id": "b77-train-02028",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-65c559b64b3c",
+   "text": "I tried topping up for the first time today since I am a new customer. It doesn't appear that it's working. It has been pending for at least half an hour. Please take care of this."
+  },
+  {
+   "item_id": "b77-train-02029",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-f3b461b7efe3",
+   "text": "How long is a top up supposed to be pending, because an hour is too long! Can you fix this to go through?"
+  },
+  {
+   "item_id": "b77-train-02030",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-fde3674d4ab0",
+   "text": "There is a top up that has been pending for an hour and I don't know why.  I was expecting it immediately and need it now!"
+  },
+  {
+   "item_id": "b77-train-02031",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-fa8f0b1bd406",
+   "text": "Can you tell me what is wrong ? I top-up with you all the time but this time it just shows my top-up as pending. What is happening?"
+  },
+  {
+   "item_id": "b77-train-02032",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-fdae861ee28a",
+   "text": "My top-up appears to be pending."
+  },
+  {
+   "item_id": "b77-train-02033",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-61f0f691627b",
+   "text": "Is there a reason that my top-up is still pending?"
+  },
+  {
+   "item_id": "b77-train-02034",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-941e8b1110d8",
+   "text": "why is top up pending"
+  },
+  {
+   "item_id": "b77-train-02035",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-5e7fe02c58b7",
+   "text": "I topped-up my account, but I don't think it went through."
+  },
+  {
+   "item_id": "b77-train-02036",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-bf473d1c9082",
+   "text": "The top-up is broken."
+  },
+  {
+   "item_id": "b77-train-02037",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-70c7b3194a3d",
+   "text": "Is there something wrong with my top up I did an hour ago? it's still pending. I need that money, i cant afford to wait or have it come back to me."
+  },
+  {
+   "item_id": "b77-train-02038",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-4b2cd3b788ee",
+   "text": "Why is my top-up pending?"
+  },
+  {
+   "item_id": "b77-train-02039",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-68e72848068d",
+   "text": "How come my top-up didn't go through instantly, like it usually does?"
+  },
+  {
+   "item_id": "b77-train-02040",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-a248ff2e7e4c",
+   "text": "It's been some time since refilled the top-up."
+  },
+  {
+   "item_id": "b77-train-02041",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-d6bde502b1c5",
+   "text": "I added money to the card but the transaction didn't go through"
+  },
+  {
+   "item_id": "b77-train-02042",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-2525657a8a22",
+   "text": "How long do I need to wait til my top up isn't pending?"
+  },
+  {
+   "item_id": "b77-train-02043",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-936125e975ef",
+   "text": "top up not completed"
+  },
+  {
+   "item_id": "b77-train-02044",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-06e20c1c8419",
+   "text": "It appears my top-up has not gone through."
+  },
+  {
+   "item_id": "b77-train-02045",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-33e00c47d1c0",
+   "text": "Even though I added money ey to the card, I couldn't use it"
+  },
+  {
+   "item_id": "b77-train-02046",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-becb189b9034",
+   "text": "How long does it take for a top up to be approved?"
+  },
+  {
+   "item_id": "b77-train-02047",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-072d674c98aa",
+   "text": "How do I make my top up complete?"
+  },
+  {
+   "item_id": "b77-train-02048",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-0dd1f110649d",
+   "text": "What is taking so long with my top up?"
+  },
+  {
+   "item_id": "b77-train-02049",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-6d7527922005",
+   "text": "When will my top up be applied?"
+  },
+  {
+   "item_id": "b77-train-02050",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-aeafffbb961c",
+   "text": "Can you look into why my most recent top-up is showing as pending? I thought it was supposed to be instantaneous."
+  },
+  {
+   "item_id": "b77-train-02051",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-9e21dd9837b3",
+   "text": "I just made a top-up but it shows as pending! I use your service all the time and have never had a problem before. Why does it keep showing up as pending?"
+  },
+  {
+   "item_id": "b77-train-02052",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-731e14038b65",
+   "text": "How long does my top up pending last?"
+  },
+  {
+   "item_id": "b77-train-02053",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-a383d2db0351",
+   "text": "I topped up last night but don't have any funds, why not?"
+  },
+  {
+   "item_id": "b77-train-02054",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-df8c07abff3d",
+   "text": "How long should it take for my top-up to finish? I've been waiting a while."
+  },
+  {
+   "item_id": "b77-train-02055",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-d93d9ba9fad0",
+   "text": "Is there a reason my top-up has not gone through?"
+  },
+  {
+   "item_id": "b77-train-02056",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-d069340cc362",
+   "text": "Problem with my top up going through"
+  },
+  {
+   "item_id": "b77-train-02057",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-8ab047207bb2",
+   "text": "How do I know if my top-up went through?"
+  },
+  {
+   "item_id": "b77-train-02058",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-ac74121a67f2",
+   "text": "Can you please sort out your top up? I need this to go through asap because I really need the money. It's already been pending for an hour."
+  },
+  {
+   "item_id": "b77-train-02059",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-68b3c2154604",
+   "text": "Can you tell me why my pop-up is still pending?"
+  },
+  {
+   "item_id": "b77-train-02060",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-8085b64cd6e5",
+   "text": "new customer and filling gas for the first time today, not working,"
+  },
+  {
+   "item_id": "b77-train-02061",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-72af5e81ffac",
+   "text": "What's taking my top-up so long?"
+  },
+  {
+   "item_id": "b77-train-02062",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-68a294c2a80d",
+   "text": "What is wrong with my top-up?"
+  },
+  {
+   "item_id": "b77-train-02063",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-6e1a8b8717d4",
+   "text": "When will my top up process?"
+  },
+  {
+   "item_id": "b77-train-02064",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-a5ce4a86328c",
+   "text": "Can you explain to me why a top-up would still be pending?"
+  },
+  {
+   "item_id": "b77-train-02065",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-a0c0d36ca8ed",
+   "text": "How long will it take for my top up to work? It's still pending"
+  },
+  {
+   "item_id": "b77-train-02066",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-658c26f17a9b",
+   "text": "Isn't my top-up supposed to mean its complete?"
+  },
+  {
+   "item_id": "b77-train-02067",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-79d017b192f2",
+   "text": "What is the reason that my top-up is still pending?"
+  },
+  {
+   "item_id": "b77-train-02068",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-c13e18b60cfb",
+   "text": "When will my top up go through?"
+  },
+  {
+   "item_id": "b77-train-02069",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-335835b80e88",
+   "text": "Please sort your top up! My top up has been pending for an hour already. Can you please make it go through as soon as possible. I really need the money."
+  },
+  {
+   "item_id": "b77-train-02070",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-c9f49c203f12",
+   "text": "My top-up has not posted."
+  },
+  {
+   "item_id": "b77-train-02071",
+   "label": "pending_top_up",
+   "split": "validation",
+   "template_family": "fam-45190fe06ee8",
+   "text": "I made a top up yesterday but it's still pending."
+  },
+  {
+   "item_id": "b77-train-02072",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-3443142a6a40",
+   "text": "Hello, I'm a brand new customer and tried topping up for the first time today. It has been pending for half an hour and doesn't seem to be working. Please resolve this."
+  },
+  {
+   "item_id": "b77-train-02073",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-a32b31dba33e",
+   "text": "I have a new card and I can't add money to it.  I tried about 30 minutes ago and it is still pending.  What do I do?"
+  },
+  {
+   "item_id": "b77-train-02074",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-9bc6e1441dfd",
+   "text": "I'm not certain my top-up went through yet."
+  },
+  {
+   "item_id": "b77-train-02075",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-3f9f1ce2724c",
+   "text": "I've been waiting for over an hour for a top up to go through.  How long is this supposed to take?  I really need this money."
+  },
+  {
+   "item_id": "b77-train-02076",
+   "label": "pending_top_up",
+   "split": "train",
+   "template_family": "fam-668ee6a65589",
+   "text": "Where to check top ups pending?"
+  },
+  {
+   "item_id": "b77-train-02077",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-93de94fd95a6",
+   "text": "Cancel a transaction"
+  },
+  {
+   "item_id": "b77-train-02078",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-92ff77428935",
+   "text": "Am I able to cancel a transfer I just made"
+  },
+  {
+   "item_id": "b77-train-02079",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-2a9811419160",
+   "text": "I needed to make a payment on my account, but I typed in the incorrect number.  The app won't allow me to cancel this transaction.  I need it cancelled ASAP!!"
+  },
+  {
+   "item_id": "b77-train-02080",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-9787d53dbb82",
+   "text": "I made a mistake this morning when I did a transfer. How do I reverse it?"
+  },
+  {
+   "item_id": "b77-train-02081",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-9febcb5b4635",
+   "text": "Can I cancel a transaction?"
+  },
+  {
+   "item_id": "b77-train-02082",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-c5a39850df10",
+   "text": "Hi, I sent a payment to the wrong account number - can you cancel it as soon as possible?"
+  },
+  {
+   "item_id": "b77-train-02083",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-83598720a0a9",
+   "text": "How do I revert a transaction?"
+  },
+  {
+   "item_id": "b77-train-02084",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-a1c14963e2a0",
+   "text": "I just realized I made the wrong transaction yesterday. Would  you please make it correct?I need it by tomorrow Please."
+  },
+  {
+   "item_id": "b77-train-02085",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-00725957717f",
+   "text": "How do i cancel a charge?"
+  },
+  {
+   "item_id": "b77-train-02086",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-a33b289fe26c",
+   "text": "I didn't want to make a transaction, I want to revert it"
+  },
+  {
+   "item_id": "b77-train-02087",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-950e9aba59ca",
+   "text": "Is there a way to undo a transaction?"
+  },
+  {
+   "item_id": "b77-train-02088",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-1449c7be3f26",
+   "text": "I accidentally made a payment from the wrong account yesterday. It's my rent payment, and it's very large, so the account I paid from won't be able to cover the amount. It's really important that the payment be made from the right account?"
+  },
+  {
+   "item_id": "b77-train-02089",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-6cb613286c04",
+   "text": "I would like help to revert a transaction I did this morning"
+  },
+  {
+   "item_id": "b77-train-02090",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-ef75350a81af",
+   "text": "Please help revert my transaction from this morning."
+  },
+  {
+   "item_id": "b77-train-02091",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-b901efc5e8af",
+   "text": "Is there any way to cancel my transfer"
+  },
+  {
+   "item_id": "b77-train-02092",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-ebfecc4cff7c",
+   "text": "I messed up a transfer and need to reverse it."
+  },
+  {
+   "item_id": "b77-train-02093",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-9fc53c4e5a07",
+   "text": "Please cancel my most recent transfer, it was a mistake. This is an emergency. It needs to be canceled before it goes through."
+  },
+  {
+   "item_id": "b77-train-02094",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-10cdfc9a7d30",
+   "text": "I made a mistake and performed a transaction on the wrong account!"
+  },
+  {
+   "item_id": "b77-train-02095",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-105878885e56",
+   "text": "I want to revert a transaction I did this morning"
+  },
+  {
+   "item_id": "b77-train-02096",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-f027b9988f6c",
+   "text": "I need to change a transfer."
+  },
+  {
+   "item_id": "b77-train-02097",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-610c07810496",
+   "text": "How do I cancel a transaction?"
+  },
+  {
+   "item_id": "b77-train-02098",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-73f8ea5f0031",
+   "text": "I need to cancel a transaction please!"
+  },
+  {
+   "item_id": "b77-train-02099",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-1ca803f55137",
+   "text": "I want to revert a transaction I did"
+  },
+  {
+   "item_id": "b77-train-02100",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-039662faaab9",
+   "text": "Could I please cancel my transfer, I paid it into the wrong account. I need to pay it into the right account by tomorrow."
+  },
+  {
+   "item_id": "b77-train-02101",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-92eba744451e",
+   "text": "I need a transfer cancelled."
+  },
+  {
+   "item_id": "b77-train-02102",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-bc2f2451451f",
+   "text": "I did a transaction this morning and now I want to cancel it."
+  },
+  {
+   "item_id": "b77-train-02103",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-e093cbcf22ff",
+   "text": "A transfer has to be cancelled."
+  },
+  {
+   "item_id": "b77-train-02104",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-b06c89e240b0",
+   "text": "Is it possible to cancel a transaction?"
+  },
+  {
+   "item_id": "b77-train-02105",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-0581228cf087",
+   "text": "I messed up and made a transaction using the wrong account."
+  },
+  {
+   "item_id": "b77-train-02106",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-255de3b45a55",
+   "text": "One of my transactions needs to be canceled."
+  },
+  {
+   "item_id": "b77-train-02107",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-4868ee11216a",
+   "text": "I need to stop a transaction that I made."
+  },
+  {
+   "item_id": "b77-train-02108",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-e1fe7dc21721",
+   "text": "I need to cancel a transfer I made."
+  },
+  {
+   "item_id": "b77-train-02109",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-52c011d0eb52",
+   "text": "My transfer was wrong, are you able to stop it before it goes through please?"
+  },
+  {
+   "item_id": "b77-train-02110",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-33bbf8a323e6",
+   "text": "I used the wrong account."
+  },
+  {
+   "item_id": "b77-train-02111",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-54b6a87c3635",
+   "text": "I've made a horrible mistake!  I transferred money to the wrong account by accident!  I entered one of the digits wrong.  I need this cancelled immediately please."
+  },
+  {
+   "item_id": "b77-train-02112",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-885eaf2b1c8c",
+   "text": "What are the steps I need to take to cancel a transaction?"
+  },
+  {
+   "item_id": "b77-train-02113",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-ada98cffc5ba",
+   "text": "I would like to cancel a transfer...is this possible?"
+  },
+  {
+   "item_id": "b77-train-02114",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-c55b60ab4262",
+   "text": "I want to cancel the transaction I made earlier"
+  },
+  {
+   "item_id": "b77-train-02115",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-88f5c6305279",
+   "text": "I submitted a transaction but it was for the incorrect account."
+  },
+  {
+   "item_id": "b77-train-02116",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-cbeebce6eb87",
+   "text": "I stupidly initiated a rent payment from the wrong account yesterday. It can't be paid from that account, but it really needs to get paid on time. Am I able to move the payment to the right account?"
+  },
+  {
+   "item_id": "b77-train-02117",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-bcab479bb897",
+   "text": "Can you help me to quickly cancel a transaction I accidentally did to the wrong account?"
+  },
+  {
+   "item_id": "b77-train-02118",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-8da0814598b3",
+   "text": "I don't think the transaction has gone through, so can I cancel a transfer?"
+  },
+  {
+   "item_id": "b77-train-02119",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-3bf20ffacc47",
+   "text": "I wanna revert a transaction i did this morning."
+  },
+  {
+   "item_id": "b77-train-02120",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-e7e565d5afeb",
+   "text": "I did a transaction to a wrong account!"
+  },
+  {
+   "item_id": "b77-train-02121",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-b7a37645edf6",
+   "text": "Please help me cancel a transaction."
+  },
+  {
+   "item_id": "b77-train-02122",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-48cf0cec2b7d",
+   "text": "I entered a typo when I was transferring money and now I've sent it to an incorrect account.  This is so bad!  I need it cancelled now."
+  },
+  {
+   "item_id": "b77-train-02123",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-b8cc2a8f5614",
+   "text": "How fast can you fix an error in payment?  I made a payment in the wrong account yesterday and it needs to be adjusted by tomorrow for my rent."
+  },
+  {
+   "item_id": "b77-train-02124",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-856bb52abdad",
+   "text": "Please cancel my last transaction."
+  },
+  {
+   "item_id": "b77-train-02125",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-99c81ac0d666",
+   "text": "How to cancel a transaction"
+  },
+  {
+   "item_id": "b77-train-02126",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-ef14266a5e39",
+   "text": "I need to cancel a transfer"
+  },
+  {
+   "item_id": "b77-train-02127",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-67714d0fc571",
+   "text": "Help me cancel a transfer."
+  },
+  {
+   "item_id": "b77-train-02128",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-b4248c266385",
+   "text": "who do I talk to, to cancel a transfer?"
+  },
+  {
+   "item_id": "b77-train-02129",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-e2ba12cb3f90",
+   "text": "Help! I need to cancel a transaction."
+  },
+  {
+   "item_id": "b77-train-02130",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-5b29abc743ea",
+   "text": "I made a mistake and need to cancel a transfer."
+  },
+  {
+   "item_id": "b77-train-02131",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-2ce54b787207",
+   "text": "If I make a mistake can I cancel the transaction?"
+  },
+  {
+   "item_id": "b77-train-02132",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-7321218194a1",
+   "text": "I need to cancel a transaction."
+  },
+  {
+   "item_id": "b77-train-02133",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-86e599482611",
+   "text": "I don't need to transfer anymore and I want to cancel it."
+  },
+  {
+   "item_id": "b77-train-02134",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-6e5974b2f5fc",
+   "text": "How do I cancel a transfer?"
+  },
+  {
+   "item_id": "b77-train-02135",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-4a74bc56f8f7",
+   "text": "I made a mistake on the last transfer I made, who must I speak with to cancel?"
+  },
+  {
+   "item_id": "b77-train-02136",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-3faa248deab6",
+   "text": "Who do I call to cancel a transfer?"
+  },
+  {
+   "item_id": "b77-train-02137",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-7819f4df80c0",
+   "text": "It is extremely important that I cancel the transfer I made yesterday and put the money into a different account.  Is this possible?"
+  },
+  {
+   "item_id": "b77-train-02138",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-32c41cc8d285",
+   "text": "I made a transaction to the wrong account!"
+  },
+  {
+   "item_id": "b77-train-02139",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-de6f8769d27e",
+   "text": "Is there any way to cancel a recent transfer?  I did not mean to make it and need to make sure it does not go through."
+  },
+  {
+   "item_id": "b77-train-02140",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-4c14e1ddf30d",
+   "text": "Is there a way to revert a transaction?"
+  },
+  {
+   "item_id": "b77-train-02141",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-4a89ccf484dd",
+   "text": "I have a transaction and would like to know if I it's cancelable?"
+  },
+  {
+   "item_id": "b77-train-02142",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-d794227736a0",
+   "text": "I accidentally made a payment to a wrong account. What should I do?"
+  },
+  {
+   "item_id": "b77-train-02143",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-877b0b0b03b6",
+   "text": "How can I cancel my transfer?"
+  },
+  {
+   "item_id": "b77-train-02144",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-8f0a9842ea30",
+   "text": "I just realized I made the wrong transaction  yesterday. Would  you please make it correct?I need it by tomorrow."
+  },
+  {
+   "item_id": "b77-train-02145",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-e2b196531ba4",
+   "text": "Am I able to stop a transfer?"
+  },
+  {
+   "item_id": "b77-train-02146",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-4ffa6b1bff35",
+   "text": "I made a transaction, but I made it to an account I didn't mean to make it to."
+  },
+  {
+   "item_id": "b77-train-02147",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-89e4256f7036",
+   "text": "stop the transaction"
+  },
+  {
+   "item_id": "b77-train-02148",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-0b6e5a254073",
+   "text": "I need to reverse a transaction"
+  },
+  {
+   "item_id": "b77-train-02149",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-94f66462b39f",
+   "text": "I just realised I made the wrong payment yesterday. Can you please change it to the right account? It's my rent payment and really really needs to be in the right account by tomorrow"
+  },
+  {
+   "item_id": "b77-train-02150",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-f8708e96859d",
+   "text": "I've just made a money transfer to the wrong account, I need to stop the money from being moved as it may be going to someone I don't know.  Please can you help?"
+  },
+  {
+   "item_id": "b77-train-02151",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-46a3e5b0a885",
+   "text": "Please help!  The app won't let me cancel a money transfer.  I accidently sent money to an account that wasn't mine.  I need this cancelled immediately."
+  },
+  {
+   "item_id": "b77-train-02152",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-a38b39633318",
+   "text": "Help me cancel a transaction."
+  },
+  {
+   "item_id": "b77-train-02153",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-c8942870008a",
+   "text": "I already made a transfer and want to cancel it, how do I do that?"
+  },
+  {
+   "item_id": "b77-train-02154",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-cb89c164af62",
+   "text": "Hi , I just came to know I made the wrong transaction  yesterday. Would  you please make it correct?I need it by tomorrow."
+  },
+  {
+   "item_id": "b77-train-02155",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-796a9da7ba2b",
+   "text": "I sent a payment to the wrong account number - can that transaction be reversed? I am worried about accidentally giving my money away."
+  },
+  {
+   "item_id": "b77-train-02156",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-39ea10070786",
+   "text": "I want to reverse a transaction I did this morning"
+  },
+  {
+   "item_id": "b77-train-02157",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-a486ac1b8220",
+   "text": "I need you to stop the transfer I just started as soon as possible, I just realized it's not correct!"
+  },
+  {
+   "item_id": "b77-train-02158",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-160dd872a228",
+   "text": "I would like to cancel my previous transaction"
+  },
+  {
+   "item_id": "b77-train-02159",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-2fd77da8faa7",
+   "text": "I need urgent help. I realize I sent my payment to the wrong account number. I made a typo. Please cancel the transfer now. There isn't an option from the app."
+  },
+  {
+   "item_id": "b77-train-02160",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-1d84dbc8f768",
+   "text": "I made a mistake and did a transaction to a wrong account, can I cancel?"
+  },
+  {
+   "item_id": "b77-train-02161",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-57a0238f5313",
+   "text": "Hi, I made a transfer yesterday that I need to reverse.  I need to put the money in a different account."
+  },
+  {
+   "item_id": "b77-train-02162",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-63afc7b08509",
+   "text": "I need urgent help. I realize I sent my payment to the wrong account number. I made a typo. Please cancel the transfer immediately. I cannot do anything from the app."
+  },
+  {
+   "item_id": "b77-train-02163",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-abb54308cfa5",
+   "text": "I want to cancel a transaction."
+  },
+  {
+   "item_id": "b77-train-02164",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-5641219bdcd2",
+   "text": "I made a rent payment from the wrong account yesterday. It absolutely has to go through tomorrow, so can you please reroute the payment to the right account?"
+  },
+  {
+   "item_id": "b77-train-02165",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-dab9b0ac29f7",
+   "text": "I no longer want to transfer funds, can we cancel that transaction?"
+  },
+  {
+   "item_id": "b77-train-02166",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-ce2f2b643251",
+   "text": "I made a mistake when sending a payment, sending it to the wrong account number (with a typo) - can you please cancel the transaction?"
+  },
+  {
+   "item_id": "b77-train-02167",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-e2aada516432",
+   "text": "I need to cancel my recent transfer as soon as possible. I made an error there. Please help before it goes through."
+  },
+  {
+   "item_id": "b77-train-02168",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-291abf0adf41",
+   "text": "I am trying to revert a transcation I did this morning"
+  },
+  {
+   "item_id": "b77-train-02169",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-378d2d160065",
+   "text": "A payment I made is for a wrong amount can you help me correct the mistake."
+  },
+  {
+   "item_id": "b77-train-02170",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-d8c720cfaed9",
+   "text": "I inadvertently completed a transaction on a wrong account."
+  },
+  {
+   "item_id": "b77-train-02171",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-85d06ca0759b",
+   "text": "I used the wrong account number!"
+  },
+  {
+   "item_id": "b77-train-02172",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-39c6e5cc48b9",
+   "text": "How can I cancel a transfer I made"
+  },
+  {
+   "item_id": "b77-train-02173",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-5ffce6793962",
+   "text": "I made a mistake of transferring, can I cancel my previous transfer?"
+  },
+  {
+   "item_id": "b77-train-02174",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-98e55df670e3",
+   "text": "I made a mistake when making my last transfer, please cancel before it goes thru."
+  },
+  {
+   "item_id": "b77-train-02175",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-2eb904e12c56",
+   "text": "Can I stop a transaction?"
+  },
+  {
+   "item_id": "b77-train-02176",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-8759d6a6d517",
+   "text": "I wish to cancel a transfer"
+  },
+  {
+   "item_id": "b77-train-02177",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-dac413a05645",
+   "text": "I want to take back my transaction"
+  },
+  {
+   "item_id": "b77-train-02178",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-9145213fc015",
+   "text": "Is it possible for a transaction to be cancelled?"
+  },
+  {
+   "item_id": "b77-train-02179",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-58894f3dca3b",
+   "text": "Hey i need help urgently. I just realised I sent my payment to the wrong account number, there is a typo! Please cancel it immediately, I can't do it anymore from the app"
+  },
+  {
+   "item_id": "b77-train-02180",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-99987960ea8d",
+   "text": "is it possible to cancel transactions?"
+  },
+  {
+   "item_id": "b77-train-02181",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-28df012331dc",
+   "text": "Help! I made a transfer in error and need to cancel it before it's complete!"
+  },
+  {
+   "item_id": "b77-train-02182",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-5090ddce58df",
+   "text": "I made a terrible mistake when typing in my account number.  I accidently sent money to the wrong account.  I noticed the app won't allow me to void the transaction.  Can someone help me with this immediately?"
+  },
+  {
+   "item_id": "b77-train-02183",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-d2c436527eab",
+   "text": "Is it possible to cancel my transfer?"
+  },
+  {
+   "item_id": "b77-train-02184",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-c7f9101bad7b",
+   "text": "How do I fix a transaction to the wrong account?"
+  },
+  {
+   "item_id": "b77-train-02185",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-94923489d1c4",
+   "text": "I goofed up and used the wrong account.  Please help."
+  },
+  {
+   "item_id": "b77-train-02186",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-d8da98e2d87a",
+   "text": "I want to cancel a transfer I just made."
+  },
+  {
+   "item_id": "b77-train-02187",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-bd20c63bcc4e",
+   "text": "Cancel Transaction"
+  },
+  {
+   "item_id": "b77-train-02188",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-7fdbf9191c02",
+   "text": "Could you refund my transaction, I paid it into the wrong account. I need to be able to pay it into the right account by tomorrow."
+  },
+  {
+   "item_id": "b77-train-02189",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-8416dd72bd9e",
+   "text": "My transaction is on the wrong account."
+  },
+  {
+   "item_id": "b77-train-02190",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-637ac20b9ee9",
+   "text": "I paid my rent into the wrong account, could you please pay it into the right account, it needs to be done by tomorrow."
+  },
+  {
+   "item_id": "b77-train-02191",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-aee84c283159",
+   "text": "How do I go about cancelling a transaction?"
+  },
+  {
+   "item_id": "b77-train-02192",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-7b5785a1839b",
+   "text": "I have arranged a transfer, but no longer need to send it. How do I stop the transfer?"
+  },
+  {
+   "item_id": "b77-train-02193",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-054911af037c",
+   "text": "I would like to cancel a transfer"
+  },
+  {
+   "item_id": "b77-train-02194",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-22b5a374d115",
+   "text": "Please help me, there is a transaction in the incorrect account."
+  },
+  {
+   "item_id": "b77-train-02195",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-f20d5f98b973",
+   "text": "How can I revert a transaction from this morning?"
+  },
+  {
+   "item_id": "b77-train-02196",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-deb4d9d1ea2b",
+   "text": "How do I cancel a recent transfer?"
+  },
+  {
+   "item_id": "b77-train-02197",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-881fecf9dba6",
+   "text": "Please can you block the transaction I just sent from my account? It was a payment but I accidently typed in the wrong details and think it might have gone to the wrong place."
+  },
+  {
+   "item_id": "b77-train-02198",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-36c0e85f6b3d",
+   "text": "I made a transaction this morning but I need to revert it now."
+  },
+  {
+   "item_id": "b77-train-02199",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-c69a08316d71",
+   "text": "I made the incorrect payment for my rent yesterday and this needs to be fixed by no later than tomorrow. How can you help?"
+  },
+  {
+   "item_id": "b77-train-02200",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-37fc09101d8d",
+   "text": "I recently made a transfer but I need to cancel it as soon as possible.  Please let me know when this happens."
+  },
+  {
+   "item_id": "b77-train-02201",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-1ae7ad3da2dd",
+   "text": "I made a transfer into my account and now I need to cancel it"
+  },
+  {
+   "item_id": "b77-train-02202",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-3fa947369f60",
+   "text": "Cancel my transfer, please."
+  },
+  {
+   "item_id": "b77-train-02203",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-58d9d083f970",
+   "text": "I need to cancel a transaction immediately."
+  },
+  {
+   "item_id": "b77-train-02204",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-aa1824992e84",
+   "text": "Please help me!  A payment I made had an error on the account number and I can't cancel on my side.  Can you cancel it?"
+  },
+  {
+   "item_id": "b77-train-02205",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-ae41ead95af5",
+   "text": "I need to cancel my recent transfer quickly since I made a mistake. Please help before it goes through."
+  },
+  {
+   "item_id": "b77-train-02206",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-6b0d9f28dc58",
+   "text": "Can I cancel a transfer I made"
+  },
+  {
+   "item_id": "b77-train-02207",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-306885782e62",
+   "text": "Where do I go to cancel a transaction?"
+  },
+  {
+   "item_id": "b77-train-02208",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-3d17fa436825",
+   "text": "How can I cancel a transaction to a wrong account?"
+  },
+  {
+   "item_id": "b77-train-02209",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-2860881f630e",
+   "text": "There's been a transaction to the wrong account."
+  },
+  {
+   "item_id": "b77-train-02210",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-ff0c05b6d18a",
+   "text": "Please cancel the transfer I just made.  I put in the wrong account number and can't seem to stop it on the app."
+  },
+  {
+   "item_id": "b77-train-02211",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-ecfa3a4dda25",
+   "text": "I want to revert this mornings transaction."
+  },
+  {
+   "item_id": "b77-train-02212",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-a81dbde26775",
+   "text": "I didn't mean to do the transfer, is there any way to cancel it?"
+  },
+  {
+   "item_id": "b77-train-02213",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-86c5bac92bdc",
+   "text": "I need immediate assistance in canceling a transfer which was a mistake. Please help me quickly so this does not go through."
+  },
+  {
+   "item_id": "b77-train-02214",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-9eeb0bfd8fa8",
+   "text": "Cancelling a transaction"
+  },
+  {
+   "item_id": "b77-train-02215",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-2bf6d6d1a3f6",
+   "text": "The wrong account was used during a transaction."
+  },
+  {
+   "item_id": "b77-train-02216",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-ddde01cab1ab",
+   "text": "I just initiated a transfer but I'd like to cancel it."
+  },
+  {
+   "item_id": "b77-train-02217",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-def7f92c0c93",
+   "text": "My morning transaction needs to be canceled."
+  },
+  {
+   "item_id": "b77-train-02218",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-c9e7b9652c58",
+   "text": "My transaction from earlier needs to be reversed."
+  },
+  {
+   "item_id": "b77-train-02219",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-7ad656cd045b",
+   "text": "I recently made a transfer that I would like to cancel"
+  },
+  {
+   "item_id": "b77-train-02220",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-dd3ed4105671",
+   "text": "Yesterday, I made an incorrect payment to the wrong account for my rent payment. I need this addressed as soon as possible and the funds transferred to the correct account by no later than tomorrow."
+  },
+  {
+   "item_id": "b77-train-02221",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-73bfd9b3e2f9",
+   "text": "What do I need to do to cancel a transaction?"
+  },
+  {
+   "item_id": "b77-train-02222",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-6a148a28191a",
+   "text": "How can I cancel this transaction?"
+  },
+  {
+   "item_id": "b77-train-02223",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-14802b976b1a",
+   "text": "Help please!  My rent payment is coming out tomorrow and I made a payment mistake yesterday! Can you put in in the correct account?"
+  },
+  {
+   "item_id": "b77-train-02224",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-9f6b4f8c27a5",
+   "text": "I need help right now. I realize I sent my payment to the wrong account number after making a typo. Please cancel the transfer now since I can't do it from the app."
+  },
+  {
+   "item_id": "b77-train-02225",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-788dd54f06ad",
+   "text": "I need help as fast as possible! I made a mistake on my most recent transfer; can you please stop it before it goes through?"
+  },
+  {
+   "item_id": "b77-train-02226",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-c386026aa73f",
+   "text": "I want to cancel a transaction from this morning."
+  },
+  {
+   "item_id": "b77-train-02227",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-ebbe17f15635",
+   "text": "A transfer has been made in my account that I need to cancel.  This was a mistake on my part and I hope we can get this resolved quickly."
+  },
+  {
+   "item_id": "b77-train-02228",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-ac7950bec639",
+   "text": "I need to cancel my recent transfer. I made a mistake. Please help quickly before the transfer goes through."
+  },
+  {
+   "item_id": "b77-train-02229",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-77dd8cb916b7",
+   "text": "I'm really upset because I made a typo during a transfer and now I've sent money to the wrong account.  I can't fix this with the app.  Please help me immediately!"
+  },
+  {
+   "item_id": "b77-train-02230",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-2be30b69600b",
+   "text": "There was a transaction this morning that I'd like to reverse."
+  },
+  {
+   "item_id": "b77-train-02231",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-2e3b13580773",
+   "text": "What do I have to do to cancel a transfer?"
+  },
+  {
+   "item_id": "b77-train-02232",
+   "label": "cancel_transfer",
+   "split": "validation",
+   "template_family": "fam-6ab7c8e80fc2",
+   "text": "I wanted to transfer money to another account, but now I don't have to so I'd like to cancel said transfer. How can I do that?"
+  },
+  {
+   "item_id": "b77-train-02233",
+   "label": "cancel_transfer",
+   "split": "train",
+   "template_family": "fam-72e5c458f6e5",
+   "text": "please cancel the transaction"
+  },
+  {
+   "item_id": "b77-train-03994",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-0f6365372c63",
+   "text": "I'm not sure what to do about the PIN, because I don't have one yet."
+  },
+  {
+   "item_id": "b77-train-03995",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-598c0c01b1b6",
+   "text": "Is my PIN sent separably?"
+  },
+  {
+   "item_id": "b77-train-03996",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-274969fe84ce",
+   "text": "Where can I get my card PIN?"
+  },
+  {
+   "item_id": "b77-train-03997",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-805290d6610b",
+   "text": "my pin hasn't arrived in the post! How do I cancel it or get a new one?"
+  },
+  {
+   "item_id": "b77-train-03998",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-848f21f2138e",
+   "text": "Where is the card PIN located?"
+  },
+  {
+   "item_id": "b77-train-03999",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-aee608e569e9",
+   "text": "I have my card, when whill my PIN be available?"
+  },
+  {
+   "item_id": "b77-train-04000",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-11a3e203cbc0",
+   "text": "I dont have a pin"
+  },
+  {
+   "item_id": "b77-train-04001",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-30eef94ae6a0",
+   "text": "i have yet to get my pin"
+  },
+  {
+   "item_id": "b77-train-04002",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-bd6546f827d3",
+   "text": "Where is my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04003",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-ea45f9ef929d",
+   "text": "The card PIN?"
+  },
+  {
+   "item_id": "b77-train-04004",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-e0ced0222962",
+   "text": "I do not see the card PIN anywhere?"
+  },
+  {
+   "item_id": "b77-train-04005",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-803f11c2bd98",
+   "text": "My pin isn't here yet"
+  },
+  {
+   "item_id": "b77-train-04006",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-67ad2b993819",
+   "text": "Is my PIN recorded anywhere?"
+  },
+  {
+   "item_id": "b77-train-04007",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-7491e5ec85b1",
+   "text": "How will I know my pin number?"
+  },
+  {
+   "item_id": "b77-train-04008",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-503dc5905aa1",
+   "text": "I need my PIN, where is it?"
+  },
+  {
+   "item_id": "b77-train-04009",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-c05bf68836bd",
+   "text": "I haven't received my pin"
+  },
+  {
+   "item_id": "b77-train-04010",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-1c14a685b5ac",
+   "text": "I am not able to see the card PIN anywhere?"
+  },
+  {
+   "item_id": "b77-train-04011",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-7c540b7a3ad7",
+   "text": "I don't know my PIN, how can I find that out?"
+  },
+  {
+   "item_id": "b77-train-04012",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-7bf6e8432e2d",
+   "text": "Where can the pin be located?"
+  },
+  {
+   "item_id": "b77-train-04013",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-7b30f145a4bd",
+   "text": "How do I find my PIN?"
+  },
+  {
+   "item_id": "b77-train-04014",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-7501cadf1493",
+   "text": "Why have I not received my PIN"
+  },
+  {
+   "item_id": "b77-train-04015",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-15b731abda62",
+   "text": "When do I get my PIN?"
+  },
+  {
+   "item_id": "b77-train-04016",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-88c15e3b27f8",
+   "text": "Where can I locate my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04017",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-d394710698f6",
+   "text": "Tell me about the card PIN?"
+  },
+  {
+   "item_id": "b77-train-04018",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-20ad62323130",
+   "text": "In the app, where do I find my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04019",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-a41c2b66504e",
+   "text": "do i have to wait for a physical card before i get my pin"
+  },
+  {
+   "item_id": "b77-train-04020",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-5aa9a0c18d93",
+   "text": "The card PIN is not visible anywhere?"
+  },
+  {
+   "item_id": "b77-train-04021",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-8a25b32f2616",
+   "text": "I cannot see the card PIN anywhere?"
+  },
+  {
+   "item_id": "b77-train-04022",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-3880378709a9",
+   "text": "How will I receive my PIN?"
+  },
+  {
+   "item_id": "b77-train-04023",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-6147a0b8dabf",
+   "text": "My card arrived but I don't know how to get my PIN."
+  },
+  {
+   "item_id": "b77-train-04024",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-7054af150436",
+   "text": "Where should I look for my PIN number at?"
+  },
+  {
+   "item_id": "b77-train-04025",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-d3052b540fd1",
+   "text": "Where can I locate my PIN at?"
+  },
+  {
+   "item_id": "b77-train-04026",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-9cd1eb8324cf",
+   "text": "Where is the PIN for my card located?"
+  },
+  {
+   "item_id": "b77-train-04027",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-e342df561fd0",
+   "text": "I do not have my pin yet"
+  },
+  {
+   "item_id": "b77-train-04028",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-115ad201f5aa",
+   "text": "Do I have a card PIN?"
+  },
+  {
+   "item_id": "b77-train-04029",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-c9d35df3f442",
+   "text": "Where is my PIN located?"
+  },
+  {
+   "item_id": "b77-train-04030",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-d3f377fc8138",
+   "text": "I can't find the PIN."
+  },
+  {
+   "item_id": "b77-train-04031",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-018e1339db98",
+   "text": "What can you tell me about the card PIN?"
+  },
+  {
+   "item_id": "b77-train-04032",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-fe9eb52d3620",
+   "text": "Where can I find my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04033",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-13f38d230946",
+   "text": "How do I find my PIN number?"
+  },
+  {
+   "item_id": "b77-train-04034",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-f43414c30292",
+   "text": "I am yet to receive my pin."
+  },
+  {
+   "item_id": "b77-train-04035",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-522fe9688127",
+   "text": "i cannot find my card PIN"
+  },
+  {
+   "item_id": "b77-train-04036",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-1eb4df6c9507",
+   "text": "How do I set up my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04037",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-07b5c2451e2f",
+   "text": "I cannot find my PIN."
+  },
+  {
+   "item_id": "b77-train-04038",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-4c3935b670dc",
+   "text": "How do I request the PIN?"
+  },
+  {
+   "item_id": "b77-train-04039",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-803396bcb74e",
+   "text": "I haven't received the PIN yet."
+  },
+  {
+   "item_id": "b77-train-04040",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-c59096fe8cf2",
+   "text": "I signed up, but don't have a PIN. Where can I find it?"
+  },
+  {
+   "item_id": "b77-train-04041",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-3044670e1465",
+   "text": "How is the PIN delivered?"
+  },
+  {
+   "item_id": "b77-train-04042",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-837e46b7cd67",
+   "text": "Help, I don't know what the PIN is to my card?"
+  },
+  {
+   "item_id": "b77-train-04043",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-cc3bb896449c",
+   "text": "I didn't get a PIN yet. What gives?"
+  },
+  {
+   "item_id": "b77-train-04044",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-6d049c3242e6",
+   "text": "Where's my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04045",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-136bf1ba479a",
+   "text": "How do I set my physical card PIN?"
+  },
+  {
+   "item_id": "b77-train-04046",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-f7dbfafac09b",
+   "text": "wheres my pin"
+  },
+  {
+   "item_id": "b77-train-04047",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-11817308fd2f",
+   "text": "When will I have access to my pin number?"
+  },
+  {
+   "item_id": "b77-train-04048",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-221abf5381b0",
+   "text": "What's my pin number?"
+  },
+  {
+   "item_id": "b77-train-04049",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-f44957648def",
+   "text": "Where do i find my PIN?"
+  },
+  {
+   "item_id": "b77-train-04050",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-e0cbd3b05508",
+   "text": "When do I set up my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04051",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-509b503cca1d",
+   "text": "Can you tell me how to locate my PIN?"
+  },
+  {
+   "item_id": "b77-train-04052",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-955d6583eee9",
+   "text": "Do i have to wait to get the pin or can i set up a pin"
+  },
+  {
+   "item_id": "b77-train-04053",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-cab4b809e87e",
+   "text": "How do I locate my PIN now that I have my card?"
+  },
+  {
+   "item_id": "b77-train-04054",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-a3d4fc8ab0b6",
+   "text": "Where is my PIN?"
+  },
+  {
+   "item_id": "b77-train-04055",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-57bec5ad7535",
+   "text": "Explain the card PIN to me."
+  },
+  {
+   "item_id": "b77-train-04056",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-17bcd40a4621",
+   "text": "How do I find the PIN?"
+  },
+  {
+   "item_id": "b77-train-04057",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-3af0aaa6715b",
+   "text": "Will the PIN come separately?"
+  },
+  {
+   "item_id": "b77-train-04058",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-e65e80f4c549",
+   "text": "Where can I find my PIN? I haven't gotten it yet."
+  },
+  {
+   "item_id": "b77-train-04059",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-bee9426672b0",
+   "text": "Where is my pin? I don't have it yet"
+  },
+  {
+   "item_id": "b77-train-04060",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-811693c4f5fd",
+   "text": "How do I know what my PIN is?"
+  },
+  {
+   "item_id": "b77-train-04061",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-1f2b230f1abc",
+   "text": "How long does it take for me to get my pin"
+  },
+  {
+   "item_id": "b77-train-04062",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-5822429dfb1a",
+   "text": "How long do I wait for my PIN"
+  },
+  {
+   "item_id": "b77-train-04063",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-3a3d72ea2a35",
+   "text": "still need to get card pin"
+  },
+  {
+   "item_id": "b77-train-04064",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-66e08e1fa2dd",
+   "text": "I have not received my pin yet"
+  },
+  {
+   "item_id": "b77-train-04065",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-9579c89654eb",
+   "text": "How do I get my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04066",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-5b82e1c67ab7",
+   "text": "I havn't received my PIN yet."
+  },
+  {
+   "item_id": "b77-train-04067",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-42b6ab81aa84",
+   "text": "I haven't received my PIN yet. Do I need to get it from you?"
+  },
+  {
+   "item_id": "b77-train-04068",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-55e49c156c28",
+   "text": "In regards to the PIN of the card?"
+  },
+  {
+   "item_id": "b77-train-04069",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-93c49640dd2f",
+   "text": "Does the PIN come under separate cover?"
+  },
+  {
+   "item_id": "b77-train-04070",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-55d39238f1d7",
+   "text": "do i need to wait to get my card before getting a pin"
+  },
+  {
+   "item_id": "b77-train-04071",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-ee8ab6487ce4",
+   "text": "Will my pin number be sent with my card?"
+  },
+  {
+   "item_id": "b77-train-04072",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-d16a57b851e0",
+   "text": "I can't find my PIN anywhere."
+  },
+  {
+   "item_id": "b77-train-04073",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-3eb5090a6745",
+   "text": "I have a question regarding the PIN of the card?"
+  },
+  {
+   "item_id": "b77-train-04074",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-b86d91eb8a82",
+   "text": "How do I get a PIN?"
+  },
+  {
+   "item_id": "b77-train-04075",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-9d9074963c6b",
+   "text": "I haven't been sent my new pin!"
+  },
+  {
+   "item_id": "b77-train-04076",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-60391386c2b3",
+   "text": "So, the card PIN?"
+  },
+  {
+   "item_id": "b77-train-04077",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-2b44e5e14b23",
+   "text": "can i go into my app to find my pin"
+  },
+  {
+   "item_id": "b77-train-04078",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-9d8c4e27d9c3",
+   "text": "Is the PIN separately delivered?"
+  },
+  {
+   "item_id": "b77-train-04079",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-1f7c57e4fa3f",
+   "text": "I don't have a PIN at this point."
+  },
+  {
+   "item_id": "b77-train-04080",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-3bca700f7b28",
+   "text": "do i need to wait for my card before i get pin"
+  },
+  {
+   "item_id": "b77-train-04081",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-bc2650f2df0b",
+   "text": "Where do I find my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04082",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-b26092b9130f",
+   "text": "I can't find the card PIN."
+  },
+  {
+   "item_id": "b77-train-04083",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-5db79b98d579",
+   "text": "Where is the PIN number found?"
+  },
+  {
+   "item_id": "b77-train-04084",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-ed2576fe89fe",
+   "text": "When do I get my card PIN?"
+  },
+  {
+   "item_id": "b77-train-04085",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-1008a8be7f00",
+   "text": "How is my PIN sent?"
+  },
+  {
+   "item_id": "b77-train-04086",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-af52ea71bf76",
+   "text": "Is the PIN sent in another message?"
+  },
+  {
+   "item_id": "b77-train-04087",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-f2c6c70fd137",
+   "text": "Do you deliver the PIN separately?"
+  },
+  {
+   "item_id": "b77-train-04088",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-be405d5595cf",
+   "text": "Is my PIN the same thing as my passcode?"
+  },
+  {
+   "item_id": "b77-train-04089",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-c293ea9821b6",
+   "text": "I'm looking in the App and can't find my PIN, where should I look?"
+  },
+  {
+   "item_id": "b77-train-04090",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-5256087b0000",
+   "text": "I've been waiting ages and my PIN hasn't gotten here."
+  },
+  {
+   "item_id": "b77-train-04091",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-09e92b89c826",
+   "text": "How do I get started when I get my card?"
+  },
+  {
+   "item_id": "b77-train-04092",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-acf0663a1e7c",
+   "text": "Show me where I can see the PIN?"
+  },
+  {
+   "item_id": "b77-train-04093",
+   "label": "get_physical_card",
+   "split": "validation",
+   "template_family": "fam-ae4667b7689c",
+   "text": "How do I find my new pin?"
+  },
+  {
+   "item_id": "b77-train-04094",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-3d4a3eab1695",
+   "text": "can i create my own pin right away"
+  },
+  {
+   "item_id": "b77-train-04095",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-121d5eb4032b",
+   "text": "how to get card pin?"
+  },
+  {
+   "item_id": "b77-train-04096",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-d839f534d374",
+   "text": "Where do I find my PIN for my new card?"
+  },
+  {
+   "item_id": "b77-train-04097",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-eddd068f6b2c",
+   "text": "Can you deliver the PIN separately?"
+  },
+  {
+   "item_id": "b77-train-04098",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-3e359e682d1e",
+   "text": "is my pin the same as my passcode"
+  },
+  {
+   "item_id": "b77-train-04099",
+   "label": "get_physical_card",
+   "split": "train",
+   "template_family": "fam-5b4e1bfe46ea",
+   "text": "how do i get a pin for my card"
+  },
+  {
+   "item_id": "b77-test-00562",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-c2510597e0ce",
+   "text": "what is required documents for new card process ?"
+  },
+  {
+   "item_id": "b77-test-00563",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-54c35163f68d",
+   "text": "I don't know what's wrong, my contactless stopped working. Tried it in a few different places today and it didn't work in any of them."
+  },
+  {
+   "item_id": "b77-test-00564",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-6d665fa81ebc",
+   "text": "How do I get the contactless feature to work for my card?"
+  },
+  {
+   "item_id": "b77-test-00565",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-99d3c7ffc507",
+   "text": "I tried to pay contactless at the bus today and it didn't work. Any ideas why?"
+  },
+  {
+   "item_id": "b77-test-00566",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-b7d225d6ee77",
+   "text": "I've been unable to pay contactless with my card for over a week now. Is there a way to fix this issue?"
+  },
+  {
+   "item_id": "b77-test-00567",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-6a3be84d6018",
+   "text": "Do you know why my contactless won't work?"
+  },
+  {
+   "item_id": "b77-test-00569",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-795883a7ed13",
+   "text": "Do I need to replace my card if it didn't work when I tried to pay contactless at the shop today?"
+  },
+  {
+   "item_id": "b77-test-00570",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-b302caf9ea00",
+   "text": "For some reason my contactless has stopped working. I don't know what the problem is. What can I do?"
+  },
+  {
+   "item_id": "b77-test-00572",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-6731bba23080",
+   "text": "Contactless isn't working for me"
+  },
+  {
+   "item_id": "b77-test-00575",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-0d0329139027",
+   "text": "What can I do if contactless doesn't work?"
+  },
+  {
+   "item_id": "b77-test-00578",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-6cad2d186d60",
+   "text": "My contactless is not working"
+  },
+  {
+   "item_id": "b77-test-00581",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-3906682396f8",
+   "text": "I'm unable to use contactless payments for purchases."
+  },
+  {
+   "item_id": "b77-test-00582",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-097f4d4fa233",
+   "text": "When I tried to pay for my bus ride, the contactless payment wouldn't work. How can I prevent this in the future?"
+  },
+  {
+   "item_id": "b77-test-00587",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-547c97acca82",
+   "text": "The contactless I have won't work."
+  },
+  {
+   "item_id": "b77-test-00596",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-32efe14f5211",
+   "text": "How do I enable contactless pay?"
+  },
+  {
+   "item_id": "b77-test-00597",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-688eeb7efc32",
+   "text": "Do I need to make a regular payment before a contactless one?"
+  },
+  {
+   "item_id": "b77-test-00599",
+   "label": "contactless_not_working",
+   "split": "evaluation",
+   "template_family": "fam-c9e1f4350b35",
+   "text": "Should i reinstall the payment app?"
+  },
+  {
+   "item_id": "b77-test-00641",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-4c5145e9271d",
+   "text": "My card was topped this morning but I can't see the funds. Why didn't it complete?"
+  },
+  {
+   "item_id": "b77-test-00643",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-1b254b8c568e",
+   "text": "there's a delay in my top-up"
+  },
+  {
+   "item_id": "b77-test-00648",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-d5ecea9e02d1",
+   "text": "What is going on? My top-up is still pending. I use your system all the time but now it is just showing as pending."
+  },
+  {
+   "item_id": "b77-test-00652",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-18dfafe2b708",
+   "text": "My top up is pending."
+  },
+  {
+   "item_id": "b77-test-00653",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-960d07f40802",
+   "text": "Can you look into my top up please.  I made it over three hours ago and yet it's still pending."
+  },
+  {
+   "item_id": "b77-test-00654",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-8dcd6ac2652d",
+   "text": "Can you please make my top up go through as soon as possible. I really need the money and it has been pending for an hour already."
+  },
+  {
+   "item_id": "b77-test-00655",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-82591aaee94a",
+   "text": "What's going on with the top-up? All it says is pending, pending, pending! I use your service several times a week and have never had a problem before! What's going on here?"
+  },
+  {
+   "item_id": "b77-test-00661",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-bcc7d83d0de3",
+   "text": "top up did not complete"
+  },
+  {
+   "item_id": "b77-test-00663",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-415ff6ed80b8",
+   "text": "Why is my top up still pending?"
+  },
+  {
+   "item_id": "b77-test-00666",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-4817d89aa5d3",
+   "text": "OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?"
+  },
+  {
+   "item_id": "b77-test-00667",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-ddca31d93db6",
+   "text": "I'm attempting to top-up my account but it has been pending for an hour."
+  },
+  {
+   "item_id": "b77-test-00668",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-60f1adc2a672",
+   "text": "Why is my top-up still outstanding?"
+  },
+  {
+   "item_id": "b77-test-00670",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-d7b98241a69b",
+   "text": "My top up hasn't worked, it's been stuck in pending for the last couple hours"
+  },
+  {
+   "item_id": "b77-test-00672",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-c7e6399a0908",
+   "text": "Why does my top up say still pending when I used my card to do it."
+  },
+  {
+   "item_id": "b77-test-00674",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-20bfbd3aabf7",
+   "text": "Hi. I'm a new customer to your system and I think something isn't working right - or maybe it is. Maybe you can confirm. I tried to top up today (my first time ever) and it's been stuck at \"pending\" for over an hour now. Is it supposed to do this or is there something wrong in the system?"
+  },
+  {
+   "item_id": "b77-test-00675",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-415ff6ed80b8",
+   "text": "Why is my top-up still pending?"
+  },
+  {
+   "item_id": "b77-test-00676",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-a82e027205ec",
+   "text": "Topping up my card is not working because I believe the top up is pending"
+  },
+  {
+   "item_id": "b77-test-00678",
+   "label": "pending_top_up",
+   "split": "evaluation",
+   "template_family": "fam-10f331899f92",
+   "text": "The top-up has a definite problem! I regularly use your service and haven't had a problem before, but now the top-up just shows pending. Please tell my why it continues to show pending."
+  },
+  {
+   "item_id": "b77-test-00682",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-0486bbd6206b",
+   "text": "Can I cancel my transaction?"
+  },
+  {
+   "item_id": "b77-test-00683",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-ca2aa08e96d6",
+   "text": "I made a transaction but did it to the wrong account."
+  },
+  {
+   "item_id": "b77-test-00685",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-f96c942368a2",
+   "text": "I need you to cancel a transfer that I made.  It is the wrong account number and the app won't let me stop the transaction.  Please stop it!"
+  },
+  {
+   "item_id": "b77-test-00686",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-5778744b4848",
+   "text": "I need to cancel my recent transfer immediately, I made a mistake there, please help quickly before it goes through"
+  },
+  {
+   "item_id": "b77-test-00687",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-7fa53b2580d0",
+   "text": "I would like to revert a transaction I did this morning"
+  },
+  {
+   "item_id": "b77-test-00688",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-087968bff6e5",
+   "text": "If I make a transaction can I cancel it?"
+  },
+  {
+   "item_id": "b77-test-00692",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-e7c3dffaa2e3",
+   "text": "I want to cancel a transfer right away! Can you help?"
+  },
+  {
+   "item_id": "b77-test-00700",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-e9ca9c65b699",
+   "text": "I transferred the wrong amount and would like to cancel the transaction."
+  },
+  {
+   "item_id": "b77-test-00701",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-a096684498ca",
+   "text": "I made a mistake when I did a transfer so now what can I do to fix that?"
+  },
+  {
+   "item_id": "b77-test-00702",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-72a30c88548e",
+   "text": "I need to cancel an incorrect transaction."
+  },
+  {
+   "item_id": "b77-test-00704",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-bfef4ca9d12d",
+   "text": "I made a mistake with a transaction!"
+  },
+  {
+   "item_id": "b77-test-00710",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-95c94d647165",
+   "text": "My transaction needs to be canceled."
+  },
+  {
+   "item_id": "b77-test-00711",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-cd531adff31b",
+   "text": "I need to make an immediate cancellation related to a transfer. This was a mistake. Please assist quickly so this does not actually go through."
+  },
+  {
+   "item_id": "b77-test-00712",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-e3913ebfeefd",
+   "text": "I made a mistake and need to cancel a transaction"
+  },
+  {
+   "item_id": "b77-test-00713",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-638973b1681a",
+   "text": "I made an error in payment yesterday and I need it fixed asap because it's for my rent tomorrow."
+  },
+  {
+   "item_id": "b77-test-00716",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-055c7a8fd7bd",
+   "text": "I need help cancelling a transaction."
+  },
+  {
+   "item_id": "b77-test-00719",
+   "label": "cancel_transfer",
+   "split": "evaluation",
+   "template_family": "fam-5fb42e028b1e",
+   "text": "Please help me!  I need to cancel a transaction."
+  },
+  {
+   "item_id": "b77-test-01240",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-6aa12aa466f0",
+   "text": "What do I do with my card PIN?"
+  },
+  {
+   "item_id": "b77-test-01242",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-63851189c38e",
+   "text": "I do not have my pin"
+  },
+  {
+   "item_id": "b77-test-01244",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-1896494bcd9d",
+   "text": "I cannot seem to find my PIN. Where is it?"
+  },
+  {
+   "item_id": "b77-test-01245",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-6188bf511c60",
+   "text": "How do I set-up my PIN for the new card?"
+  },
+  {
+   "item_id": "b77-test-01246",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-745f59642486",
+   "text": "How do I find my card PIN?"
+  },
+  {
+   "item_id": "b77-test-01254",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-ca4bced71d19",
+   "text": "what is my card PIN"
+  },
+  {
+   "item_id": "b77-test-01255",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-6dca9d2fdc91",
+   "text": "And what about the Card's PIN?"
+  },
+  {
+   "item_id": "b77-test-01256",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-87d18ab61681",
+   "text": "About this card PIN?"
+  },
+  {
+   "item_id": "b77-test-01257",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-c2dbd95cdd37",
+   "text": "I received my card but not my PIN."
+  },
+  {
+   "item_id": "b77-test-01260",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-f01aab2b77af",
+   "text": "Does my PIN come with my card?"
+  },
+  {
+   "item_id": "b77-test-01264",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-c51a59dc1406",
+   "text": "Please help in finding my card PIN, thank you!"
+  },
+  {
+   "item_id": "b77-test-01266",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-38e203190b5a",
+   "text": "I still don't have my pin."
+  },
+  {
+   "item_id": "b77-test-01267",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-8770dc7f2fd5",
+   "text": "So what about the card PIN?"
+  },
+  {
+   "item_id": "b77-test-01269",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-9c16912bc241",
+   "text": "I need my PIN"
+  },
+  {
+   "item_id": "b77-test-01270",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-247284c8cef8",
+   "text": "Where can I find my PIN?"
+  },
+  {
+   "item_id": "b77-test-01271",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-34b5ad34d6df",
+   "text": "When do I receive my PIN"
+  },
+  {
+   "item_id": "b77-test-01273",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-2e79f740428e",
+   "text": "Is PIN delivered separately?"
+  },
+  {
+   "item_id": "b77-test-01275",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-f277591849b1",
+   "text": "What do I need to do for a PIN?"
+  },
+  {
+   "item_id": "b77-test-01276",
+   "label": "get_physical_card",
+   "split": "evaluation",
+   "template_family": "fam-ccbe7811db90",
+   "text": "Why can't I find my PIN?"
+  }
+ ],
+ "label_set": [
+  "cancel_transfer",
+  "contactless_not_working",
+  "get_physical_card",
+  "pending_top_up"
+ ],
+ "schema_version": "1.0.0",
+ "task_id": "banking-intent-routing",
+ "task_schema_version": "1.0.0"
+}

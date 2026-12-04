@@ -16,6 +16,15 @@ from taskforge.errors import TaskForgeError
 SCHEMA_VERSION = "1.0.0"
 TASK_ID = "facilities-work-order-routing"
 LABELS: tuple[str, ...] = ("custodial", "electrical", "hvac", "plumbing")
+BANKING_TASK_ID = "banking-intent-routing"
+BANKING_LABELS: tuple[str, ...] = (
+    "cancel_transfer",
+    "contactless_not_working",
+    "get_physical_card",
+    "pending_top_up",
+)
+# Each task has exactly one four-label dictionary. A dataset and its trace must agree on it.
+TASKS: dict[str, tuple[str, ...]] = {TASK_ID: LABELS, BANKING_TASK_ID: BANKING_LABELS}
 SPLITS: tuple[str, ...] = ("train", "validation", "evaluation")
 SCORING_STATUSES: tuple[str, ...] = ("scored", "abstain", "timeout", "no_result")
 VARIABLE_MODES: tuple[str, ...] = ("modeled", "observed_review")
@@ -29,7 +38,7 @@ MAX_ID_LENGTH = 64
 MAX_HORIZON_CHARS = 80
 MAX_FORECAST = 10**12
 MAX_MONEY = Decimal("1000000000")
-MONEY_PLACES = 4
+MONEY_PLACES = 8
 
 _ID_CHARS = set("abcdefghijklmnopqrstuvwxyz0123456789-")
 
@@ -161,7 +170,7 @@ def parse_money(value: Any, where: str) -> Decimal:
             "money_type",
             f"{where} uses more than {MONEY_PLACES} decimal places ({value})",
         )
-    return amount.quantize(Decimal("0.0001"))
+    return amount.quantize(Decimal(1).scaleb(-MONEY_PLACES))
 
 
 def parse_unit_interval(value: Any, where: str) -> Decimal:
@@ -182,11 +191,13 @@ def validate_dataset(document: dict[str, Any]) -> dict[str, Any]:
         ("schema_version", "task_id", "task_schema_version", "label_set", "items"),
         "dataset",
     )
-    if document["task_id"] != TASK_ID:
+    task_id = document["task_id"]
+    if task_id not in TASKS:
         raise TaskForgeError(
             "unsupported_task",
-            f"task_id {document['task_id']!r} is not {TASK_ID}",
+            f"task_id {task_id!r} is not one of {sorted(TASKS)}",
         )
+    task_labels = TASKS[task_id]
     if document["task_schema_version"] != SCHEMA_VERSION:
         raise TaskForgeError(
             "unsupported_schema_version",
@@ -194,10 +205,10 @@ def validate_dataset(document: dict[str, Any]) -> dict[str, Any]:
             f"Use {SCHEMA_VERSION}.",
         )
     labels = document["label_set"]
-    if labels != list(LABELS):
+    if labels != list(task_labels):
         raise TaskForgeError(
             "label_dictionary_mismatch",
-            f"label_set {labels!r} must be exactly {list(LABELS)}",
+            f"label_set {labels!r} must be exactly {list(task_labels)}",
         )
     items = document["items"]
     if not isinstance(items, list):
@@ -229,10 +240,10 @@ def validate_dataset(document: dict[str, Any]) -> dict[str, Any]:
         seen_ids.add(item_id)
         text = _string(item["text"], f"{where}.text ({item_id})", max_chars=MAX_TEXT_CHARS)
         label = item["label"]
-        if label not in LABELS:
+        if label not in task_labels:
             raise TaskForgeError(
                 "label_dictionary_mismatch",
-                f"{item_id} label {label!r} is outside {list(LABELS)}",
+                f"{item_id} label {label!r} is outside {list(task_labels)}",
             )
         family = _identifier(item["template_family"], f"{where}.template_family")
         split = item["split"]
@@ -269,9 +280,9 @@ def validate_dataset(document: dict[str, Any]) -> dict[str, Any]:
     normalized_items.sort(key=lambda row: row["item_id"])
     return {
         "schema_version": SCHEMA_VERSION,
-        "task_id": TASK_ID,
+        "task_id": task_id,
         "task_schema_version": SCHEMA_VERSION,
-        "label_set": list(LABELS),
+        "label_set": list(task_labels),
         "items": normalized_items,
         "split_counts": split_counts,
     }
@@ -292,7 +303,7 @@ def validate_trace(document: dict[str, Any], dataset: dict[str, Any]) -> dict[st
         raise TaskForgeError(
             "unsupported_task",
             "trace task_id and task_schema_version must match the dataset "
-            f"({TASK_ID}, {SCHEMA_VERSION})",
+            f"({dataset['task_id']}, {SCHEMA_VERSION})",
         )
     model = document["model"]
     if not isinstance(model, dict):
@@ -355,10 +366,11 @@ def validate_trace(document: dict[str, Any], dataset: dict[str, Any]) -> dict[st
             raise TaskForgeError("malformed_input", f"{item_id} timeout must be a boolean")
         label = row["output_label"]
         if status == "scored":
-            if timeout or label not in LABELS:
+            if timeout or label not in dataset["label_set"]:
                 raise TaskForgeError(
                     "label_dictionary_mismatch",
-                    f"{item_id} is scored but output_label {label!r} is not in {list(LABELS)} "
+                    f"{item_id} is scored but output_label {label!r} is not in "
+                    f"{dataset['label_set']} "
                     "with timeout false",
                 )
         elif status == "timeout":
@@ -374,9 +386,8 @@ def validate_trace(document: dict[str, Any], dataset: dict[str, Any]) -> dict[st
                     f"{item_id} {status} rows need timeout false and output_label null",
                 )
         confidence = row["confidence"]
-        if status == "scored":
-            confidence = _unit_number(confidence, f"{item_id} confidence")
-        elif confidence is not None:
+        # Hosted models often expose no confidence, so null is accepted for every status.
+        if confidence is not None:
             confidence = _unit_number(confidence, f"{item_id} confidence")
         normalized.append(
             {
@@ -405,7 +416,7 @@ def validate_trace(document: dict[str, Any], dataset: dict[str, Any]) -> dict[st
     normalized.sort(key=lambda row: row["item_id"])
     return {
         "schema_version": SCHEMA_VERSION,
-        "task_id": TASK_ID,
+        "task_id": dataset["task_id"],
         "task_schema_version": SCHEMA_VERSION,
         "model": {
             "name": model_name,

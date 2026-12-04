@@ -8,10 +8,10 @@ from pathlib import Path
 from typing import Any
 
 from taskforge.cost import money, solve_crossover
+from taskforge.evidence import compute_evidence
 from taskforge.score import review_rate, score_predictions
 from taskforge.train import predict_items, train_specialist
 from taskforge.validate import (
-    LABELS,
     load_json_object,
     validate_costs,
     validate_dataset,
@@ -44,7 +44,7 @@ def analyze_documents(
         (item for item in items if item["split"] == "evaluation"),
         key=lambda item: item["item_id"],
     )
-    model = train_specialist(train_items, validation_items)
+    model = train_specialist(train_items, validation_items, dataset["label_set"])
     specialist_rows, eval_ms = predict_items(model, evaluation_items)
     trace_by_id = {row["item_id"]: row for row in trace["results"]}
     general_rows = []
@@ -73,8 +73,8 @@ def analyze_documents(
                 "general_timeout": general["timeout"],
             }
         )
-    specialist_metrics = score_predictions(specialist_rows)
-    general_metrics = score_predictions(general_rows)
+    specialist_metrics = score_predictions(specialist_rows, dataset["label_set"])
+    general_metrics = score_predictions(general_rows, dataset["label_set"])
     specialist_rate = review_rate(
         specialist_metrics["status_counts"], specialist_metrics["evaluated_items"]
     )
@@ -98,7 +98,7 @@ def analyze_documents(
         general_rate,
         quality["specialist_macro_f1"],
     )
-    support = {label: 0 for label in LABELS}
+    support = {label: 0 for label in dataset["label_set"]}
     for row in evaluation_items:
         support[row["label"]] += 1
     return {
@@ -157,12 +157,22 @@ def analyze_documents(
             "analysis_host": f"{platform.system()} {platform.machine()} {platform.python_version()}",
         },
         "limitations": [
-            "One four-label synthetic task. Results do not transfer to other label sets.",
-            "The general model is the pinned lexical-generalist trace, not a hosted LLM.",
+            "One four-label task. Results do not transfer to other label sets or other text.",
+            f"The general model is the recorded trace of {trace['model']['name']} "
+            f"{trace['model']['revision']}; no model was called during this analysis.",
             "Cost dollars are analyst-supplied assumptions for the stated horizon.",
+            "Only abstentions, timeouts and no-results are charged a review. A request that is "
+            "scored but routed to the wrong label carries no cost here; the quality gate and "
+            "the per-label recall are the guard against that.",
             "A passing quality gate is required before the specialist is marked eligible.",
             "The linear export is for inspection. This run retrained the specialist and did not load it.",
         ],
+        "evidence": compute_evidence(
+            combined,
+            list(dataset["label_set"]),
+            costs,
+            [item["label"] for item in validation_items],
+        ),
         "specialist_export": model["export"],
     }
 
@@ -278,7 +288,7 @@ def _party_view(party: dict[str, Any], variable: Decimal, rate: Decimal) -> dict
         "inference_cost_per_request": party["inference_cost_per_request"],
         "review_cost_per_item": party["review_cost_per_item"],
         "observed_review_rate": format(rate, "f"),
-        "variable_cost_per_request": format(variable, "f"),
+        "variable_cost_per_request": format(variable.quantize(Decimal("0.0000000001")), "f"),
         "modeled_variable_cost_per_request": party["modeled_variable_cost_per_request"],
         "provenance": party["provenance"],
     }

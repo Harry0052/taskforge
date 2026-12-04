@@ -10,3 +10,4 @@ reports/
 taskforge-out/
 .coverage
 htmlcov/
+data/raw/

@@ -1,0 +1,588 @@
+{
+ "model": {
+  "hardware": "hosted API; hardware not disclosed",
+  "name": "gpt-4o",
+  "provider": "openai (recorded by Stanford CRFM HELM finance v1.0.0)",
+  "revision": "2024-05-13"
+ },
+ "results": [
+  {
+   "confidence": null,
+   "item_id": "b77-test-00562",
+   "output_label": "get_physical_card",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 237.055
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00563",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 331.25
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00564",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 383.43
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00565",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 301.515
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00566",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 382.981
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00567",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 311.562
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00569",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 254.425
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00570",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 268.502
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00572",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 765.124
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00575",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 609.472
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00578",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 789.536
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00581",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 303.982
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00582",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 407.444
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00587",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 256.552
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00596",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 398.183
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00597",
+   "output_label": "contactless_not_working",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 648.334
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00599",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 334.899
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00641",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 339.233
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00643",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 550.108
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00648",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 357.594
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00652",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 460.175
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00653",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 283.251
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00654",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 479.436
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00655",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 367.93
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00661",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 305.277
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00663",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 351.649
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00666",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 254.992
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00667",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 393.431
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00668",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 719.889
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00670",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 246.037
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00672",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 276.604
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00674",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 392.24
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00675",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 294.872
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00676",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 397.169
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00678",
+   "output_label": "pending_top_up",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 602.543
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00682",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 253.119
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00683",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 244.271
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00685",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 259.715
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00686",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 2153.713
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00687",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 389.461
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00688",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 320.391
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00692",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 306.221
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00700",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 368.257
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00701",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 240.261
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00702",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 258.847
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00704",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 227.204
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00710",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 247.766
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00711",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 731.228
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00712",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 385.325
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00713",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 349.547
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00716",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 242.447
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-00719",
+   "output_label": "cancel_transfer",
+   "scoring_status": "scored",
+   "timeout": false,
+   "wall_time_ms": 234.139
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01240",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 247.728
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01242",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 379.512
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01244",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 756.554
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01245",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 349.041
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01246",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 595.683
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01254",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 1653.833
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01255",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 239.956
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01256",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 400.433
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01257",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 306.579
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01260",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 277.513
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01264",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 292.748
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01266",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 218.61
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01267",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 385.014
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01269",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 277.939
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01270",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 404.35
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01271",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 269.798
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01273",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 384.505
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01275",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 305.471
+  },
+  {
+   "confidence": null,
+   "item_id": "b77-test-01276",
+   "output_label": null,
+   "scoring_status": "abstain",
+   "timeout": false,
+   "wall_time_ms": 405.248
+  }
+ ],
+ "run": {
+  "host": "Stanford CRFM HELM run banking77 v1.0.0",
+  "randomness": "temperature 0.0, max_tokens 30, 5 in-context examples; 77-way prompt",
+  "seed": 0,
+  "started_at": "not recorded in HELM public output",
+  "wall_time_ms_total": 29419.103
+ },
+ "schema_version": "1.0.0",
+ "task_id": "banking-intent-routing",
+ "task_schema_version": "1.0.0"
+}

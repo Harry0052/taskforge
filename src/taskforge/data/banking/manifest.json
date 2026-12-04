@@ -1,0 +1,79 @@
+{
+ "default_general_model": "gpt-4o-mini",
+ "derived_files": {
+  "costs/gpt-3.5-turbo-review-050.json": "6762ce67321dd187aa76977af0a523dd4c0999f755b64b879438a1d56911a6c4",
+  "costs/gpt-3.5-turbo-review-200.json": "faa802cad89e007b8829bbfe7b31df38f3a522bb4dca2848da9f8089c053dca1",
+  "costs/gpt-4o-mini-review-050.json": "5b6eacce795eea3c2168bd965edfda13a963c0d1c65879fbe32af03fcc4fcb83",
+  "costs/gpt-4o-mini-review-200.json": "e08209ec12fc74b95ed0dc024e1b7222054dfe04a6882a9166581ef8e8c29142",
+  "costs/gpt-4o-review-050.json": "e044232957314f09c4ed938dd26a4ef986acca436e6f2d571d6de1c406358de9",
+  "costs/gpt-4o-review-200.json": "9de3e44217a0c5e4e45af16f137ff597e1d75d50f195c6115c9d0ff41513b1c5",
+  "dataset.json": "34a336dad96187398cb0128b0092b1504d958a336f04457277939f18c5c88b16",
+  "traces/gpt-3.5-turbo.json": "44c64f3d7bca72f17db63c9d52170635ef4c1136de84fddf056d66264770103d",
+  "traces/gpt-4o-mini.json": "e94911bb06d8d3a98c0f18c4d32cd7b30ee8b7a5bb6349ad07e47d40f513c0b0",
+  "traces/gpt-4o.json": "d4d4c89382f14d4d7bf59feb9b0b151f871a973e03ec85ae611350172cb00676"
+ },
+ "evaluation_items": 71,
+ "generator": "scripts/fetch_data.py",
+ "schema_version": "1.0.0",
+ "sources": {
+  "banking77/LICENSE": {
+   "sha256": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+   "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/LICENSE"
+  },
+  "banking77/test.csv": {
+   "sha256": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+   "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/test.csv"
+  },
+  "banking77/train.csv": {
+   "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+   "url": "https://raw.githubusercontent.com/PolyAI-LDN/task-specific-datasets/57ec275d8078af65b7731c2a98be812d844a6d6b/banking_data/train.csv"
+  },
+  "helm/openai_gpt-3.5-turbo-0125/display_predictions.json": {
+   "sha256": "bc52bec21a4dbc4220f77c5ad3beb8fc7f2db39ed7e1a0e5cce402f01fe763c6",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-3.5-turbo-0125/display_predictions.json"
+  },
+  "helm/openai_gpt-3.5-turbo-0125/instances.json": {
+   "sha256": "4df1a7149f4b0c74a744f9c0a6beaf927a240adb0b1210ea0fc87d66b796e6df",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-3.5-turbo-0125/instances.json"
+  },
+  "helm/openai_gpt-3.5-turbo-0125/run_spec.json": {
+   "sha256": "6b1981ea0d76d031f546b160df315eafab0caa759d759367ea0b5a0996bcc159",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-3.5-turbo-0125/run_spec.json"
+  },
+  "helm/openai_gpt-4o-2024-05-13/display_predictions.json": {
+   "sha256": "058e3299f7221b6c06ec5fc1df5893a8a7552dfb9d8db9f9c3d6ef2b6942e857",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-2024-05-13/display_predictions.json"
+  },
+  "helm/openai_gpt-4o-2024-05-13/instances.json": {
+   "sha256": "4df1a7149f4b0c74a744f9c0a6beaf927a240adb0b1210ea0fc87d66b796e6df",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-2024-05-13/instances.json"
+  },
+  "helm/openai_gpt-4o-2024-05-13/run_spec.json": {
+   "sha256": "f1e227320625320f048d8a1471a55ca517f13d2a8d1b87188e9ed9cc97b338f8",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-2024-05-13/run_spec.json"
+  },
+  "helm/openai_gpt-4o-mini-2024-07-18/display_predictions.json": {
+   "sha256": "f1f9be486e76d506288c01a38d3afd41da3701266fea7e157aa621b8d2eb96b7",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-mini-2024-07-18/display_predictions.json"
+  },
+  "helm/openai_gpt-4o-mini-2024-07-18/instances.json": {
+   "sha256": "4df1a7149f4b0c74a744f9c0a6beaf927a240adb0b1210ea0fc87d66b796e6df",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-mini-2024-07-18/instances.json"
+  },
+  "helm/openai_gpt-4o-mini-2024-07-18/run_spec.json": {
+   "sha256": "255ca63402ea8f73892c379f897f5e362863ab45741a4ceabab54d48c7a24b6c",
+   "url": "https://storage.googleapis.com/crfm-helm-public/finance/benchmark_output/runs/v1.0.0/banking77:model=openai_gpt-4o-mini-2024-07-18/run_spec.json"
+  },
+  "litellm/model_prices_and_context_window.json": {
+   "sha256": "94aa57af1bfbe6a9023e5bdec565e854e707b31c6dd6aaf3a6bdc62141a3988e",
+   "url": "https://raw.githubusercontent.com/BerriAI/litellm/d81f64696da67d3f02e02ff9430b6dc9bcb75f49/model_prices_and_context_window.json"
+  }
+ },
+ "split_counts": {
+  "evaluation": 71,
+  "train": 350,
+  "validation": 97
+ },
+ "task_id": "banking-intent-routing",
+ "train_rows_dropped_for_eval_overlap": 0
+}

@@ -144,6 +144,10 @@ def render_markdown(result: dict[str, Any]) -> str:
     lines.extend(
         [
             "",
+            "## Statistical evidence",
+            "",
+            *_evidence_lines(result["evidence"]),
+            "",
             "## Recorded timings",
             "",
             f"General-model trace wall time {timings['general_trace_wall_time_ms_total']} ms "
@@ -176,3 +180,31 @@ def _inside(directory: Path, name: str) -> Path:
     if path.parent != directory:
         raise ValueError(f"refusing to write outside {directory}")
     return path
+
+
+def _evidence_lines(evidence: dict[str, Any]) -> list[str]:
+    cmp = evidence["comparison"]
+    cal = evidence["calibration"]
+    replay = evidence["replay"]
+    mc = cmp["mcnemar_exact"]
+    spec = cmp["specialist_macro_f1"]
+    gen = cmp["general_macro_f1"]
+    diff = cmp["macro_f1_difference"]
+    return [
+        f"Bootstrap ({cmp['resamples']} paired resamples, seed {cmp['seed']}, {cmp['items']} items):",
+        f"- Specialist macro-F1 {spec['point']} (95% CI {spec['ci95'][0]} to {spec['ci95'][1]}).",
+        f"- General macro-F1 {gen['point']} (95% CI {gen['ci95'][0]} to {gen['ci95'][1]}).",
+        f"- Difference {diff['point']} (95% CI {diff['ci95'][0]} to {diff['ci95'][1]}); "
+        f"exact McNemar p = {mc['p_value_two_sided']} "
+        f"({mc['only_specialist_correct']} items only the specialist got right, "
+        f"{mc['only_general_correct']} only the general model).",
+        f"Calibration: ECE {cal['expected_calibration_error']}, Brier {cal['brier_score']}, "
+        f"correctness ROC AUC {cal['correctness_roc_auc']}, "
+        f"average precision {cal['correctness_average_precision']}.",
+        f"Counterfactual replay ({replay['paths']} seeded paths of {replay['requests_per_path']} "
+        f"requests): net position positive in {replay['probability_net_positive_at_end']} of paths, "
+        f"5th percentile {replay['net_position_p05']}, 95th percentile max drawdown "
+        f"{replay['max_drawdown_p95']}. A bootstrap of recorded outcomes, not a time series.",
+        f"Drift: PSI {evidence['drift']['psi']}; {evidence['drift']['reading']}.",
+        "Assumptions: " + " ".join(cmp["assumptions"]),
+    ]

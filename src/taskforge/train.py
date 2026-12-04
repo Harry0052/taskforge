@@ -23,6 +23,7 @@ THRESHOLDS: tuple[float, ...] = tuple(step / 20 for step in range(0, 20))
 def train_specialist(
     train_items: list[dict[str, str]],
     validation_items: list[dict[str, str]],
+    labels: tuple[str, ...] | list[str] = LABELS,
 ) -> dict[str, Any]:
     """Fit a linear classifier and freeze the confidence cutoff on validation."""
     started = time.perf_counter()
@@ -46,7 +47,7 @@ def train_specialist(
     best_f1 = None
     best_metrics: dict[str, Any] | None = None
     for threshold in THRESHOLDS:
-        metrics = _metrics_at(vectorizer, classifier, validation_items, threshold)
+        metrics = _metrics_at(vectorizer, classifier, validation_items, threshold, labels)
         macro = metrics["macro_f1_exact"]
         if best_f1 is None or macro > best_f1 or (macro == best_f1 and threshold < best_threshold):
             best_f1 = macro
@@ -63,7 +64,7 @@ def train_specialist(
         "train_items": len(train_items),
         "validation_items": len(validation_items),
         "seed": SEED,
-        "export": export_coefficients(vectorizer, classifier),
+        "export": export_coefficients(vectorizer, classifier, labels),
     }
 
 
@@ -99,7 +100,9 @@ def predict_items(
 
 
 def export_coefficients(
-    vectorizer: TfidfVectorizer, classifier: LogisticRegression
+    vectorizer: TfidfVectorizer,
+    classifier: LogisticRegression,
+    labels: tuple[str, ...] | list[str] = LABELS,
 ) -> dict[str, Any]:
     """JSON-safe coefficients. Callers must not unpickle this document."""
     vocabulary = {term: int(index) for term, index in sorted(vectorizer.vocabulary_.items())}
@@ -107,7 +110,7 @@ def export_coefficients(
         "format": "taskforge-linear-export",
         "format_version": "1.0.0",
         "note": "Inspection artifact. TaskForge retrains from the fixture; it does not load this file.",
-        "labels": list(LABELS),
+        "labels": list(labels),
         "classes": [str(label) for label in classifier.classes_],
         "vocabulary": vocabulary,
         "idf": [float(value) for value in vectorizer.idf_],
@@ -142,6 +145,7 @@ def _metrics_at(
     classifier: LogisticRegression,
     items: list[dict[str, str]],
     threshold: float,
+    labels: tuple[str, ...] | list[str],
 ) -> dict[str, Any]:
     predictions = _predict(
         vectorizer,
@@ -158,7 +162,7 @@ def _metrics_at(
                 "scoring_status": "scored" if label is not None else "abstain",
             }
         )
-    return score_predictions(rows)
+    return score_predictions(rows, labels)
 
 
 def _public_metrics(metrics: dict[str, Any]) -> dict[str, Any]:
